@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<!-- saved from url=(0039)https://kinsta.com/blog/what-is-github/ -->
+<html lang="en-US" style="--global-banner-height: 0px;"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5ede9">
+
+<!--
+<pre>
+                                                ..                   ▄■▀▀▀▀■
+ ▄██████▄                                   –▀▀▀▀▀ ▀▀––            .▀        ▀
+█▀  ▀████ ░  ████ ███▄ ░███▄ █████▄   ▄█████████▄▄███████████▄ ▄██████▄ ▄██▄ ░
+█    ████ ░ ████ ░████ ░█████ ░████ ░████▀▀▀▀██▀ ░  ████ ░   ████▀     ▀████ ░
+ ▀   █▓▓█ ░█▓▓█ ░ █▓▓█ ░█▓▓█ ░ █▓▓█ ░▓▓█▀ ░   ▀     █▓▓█ ░  █▓▓█ ░      █▓▓█ ░
+ . ┌─█▓▓█ █▓▓█ ░──█▒▒█─░█▒▒█─░─█▒▒█─░▀▒▒▒▒▒▒▒█▄──░──█▒▒█─░─█▒▒█ ░ ──────█▒▒█ ░
+   : █░░█ ░█░░█ ░ █░░█ ░█░░█ ░ █░░█ ░  ▀░░░░░░░█ ░  █░░█ ░ █░░█ ░       █░░█ ░
+   . █..█ ░ █..█ ░█..█ ░█..█ ░ █..█ ░     .  █..█ ░ █..█ ░  █..█ ░      █..█ ░
+   | █  █ ░  █  █ █  █ ░█  █ ░ █  █ ░  ▄▀     █  █ ░█  █▄ ░  █  █▄    ▄██  █ ░
+   └ ▀███ ░───████████ ░███▀ ░─████ ░ ██──────████ ░▀███▓▀ ░  ▀██████▀ ▀██▀ ░
+      ░░░░░      ▀███▀  ░░░░░░ ████ ░ ███▄  ▄████ ░   ░░░░      ░░░░░░   ░░
+           ▄                   ▀███ ░  ▀███████▀          .
+   ┌──────▀▀▀▀ ▀▀─────────────── ██ ──────────────────────▀▀▄▄▄  ▄▄▄──────┐
+   : ░                            ▀█▄    ▄                      ▀▀       ░ :
+   |                                ▀––▀                                   |
+   |        We're building a world-class hosting platform at Kinsta.       |
+   |                                                                       |
+   |        🌎 Remote             🧕 Diverse             💪 Kick-ass      |
+   |                                                                       |
+   |                                                                       |
+   |        https://kinsta.com/careers/                     Join us!       |
+   |                                                                       |
+   |                                                                       |
+   | ░                                                                   ░ |
+   └───────▀▀▀▀ ▀▀───────────────────────────────────────────▀▀ ▀▀─────────┘
+</pre>
+-->
+
+<link rel="preload" href="https://kinsta.com/wp-content/themes/kinsta/fonts/pathway-extreme-variable.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="https://kinsta.com/wp-content/themes/kinsta/fonts/reckless-neue-light.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="https://kinsta.com/wp-content/themes/kinsta/fonts/reckless-neue-regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	
+	<!-- This site is optimized with the Yoast SEO Premium plugin v24.6 (Yoast SEO v24.6) - https://yoast.com/wordpress/plugins/seo/ -->
+	<title>What Is GitHub? A Beginner's Introduction to GitHub</title>
+	<meta name="description" content="GitHub is a for-profit company offering a cloud-based Git repository that helps developers store, manage, track and control changes to their code.">
+	<link rel="canonical" href="https://kinsta.com/blog/what-is-github/">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:type" content="article">
+	<meta property="og:title" content="What Is GitHub? A Beginner&#39;s Introduction to GitHub">
+	<meta property="og:description" content="GitHub is a for-profit company offering a cloud-based Git repository that helps developers store, manage, track and control changes to their code.">
+	<meta property="og:url" content="https://kinsta.com/blog/what-is-github/">
+	<meta property="og:site_name" content="Kinsta®">
+	<meta property="article:publisher" content="https://www.facebook.com/kinstahosting">
+	<meta property="article:published_time" content="2018-04-20T11:00:51+00:00">
+	<meta property="article:modified_time" content="2025-08-28T11:09:09+00:00">
+	<meta property="og:image" content="https://kinsta.com/wp-content/uploads/2018/04/what-is-github-1-1.png">
+	<meta property="og:image:width" content="1460">
+	<meta property="og:image:height" content="730">
+	<meta property="og:image:type" content="image/png">
+	<meta name="author" content="Jeremy Holcombe">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:description" content="GitHub is a for-profit company offering a cloud-based Git repository that helps developers store, manage, track and control changes to their code.">
+	<meta name="twitter:image" content="https://kinsta.com/wp-content/uploads/2018/04/what-is-github-1-1.png">
+	<meta name="twitter:creator" content="@kinsta">
+	<meta name="twitter:site" content="@kinsta">
+	<meta name="twitter:label1" content="Written by">
+	<meta name="twitter:data1" content="Jeremy Holcombe">
+	<meta name="twitter:label2" content="Est. reading time">
+	<meta name="twitter:data2" content="5 minutes">
+	<script src="./index_files/137c39492cc2f78f8865fd4db4c040da.js.preuzmi" type="text/javascript" async=""></script><script src="./index_files/901459863397931" async=""></script><script async="" src="./index_files/fbevents.js.preuzmi"></script><script type="text/javascript" async="" src="./index_files/analytics.js.preuzmi"></script><script src="./index_files/6635519.js.preuzmi" type="text/javascript" id="hs-script-loader"></script><script type="text/javascript" async="" src="./index_files/js"></script><script type="text/javascript" async="" src="./index_files/js(1)"></script><script type="text/javascript" async="" src="./index_files/js(2)"></script><script src="./index_files/d8a97ecac84db50be3ba6759585719cc.js.preuzmi" type="text/javascript" async=""></script><script src="./index_files/fb.js.preuzmi" type="text/javascript" id="hs-ads-pixel-6635519" data-ads-portal-id="6635519" data-ads-env="prod" data-loader="hs-scriptloader" data-hsjs-portal="6635519" data-hsjs-env="prod" data-hsjs-hublet="na1"></script><script src="./index_files/web-interactives-embed.js.preuzmi" type="text/javascript" id="hubspot-web-interactives-loader" crossorigin="anonymous" data-loader="hs-scriptloader" data-hsjs-portal="6635519" data-hsjs-env="prod" data-hsjs-hublet="na1"></script><script src="./index_files/6635519(1).js.preuzmi" type="text/javascript" id="hs-analytics"></script><script src="./index_files/banner.js.preuzmi" type="text/javascript" id="cookieBanner-6635519" data-cookieconsent="ignore" data-hs-ignore="true" data-loader="hs-scriptloader" data-hsjs-portal="6635519" data-hsjs-env="prod" data-hsjs-hublet="na1"></script><script src="./index_files/conversations-embed.js.preuzmi" type="text/javascript" id="hubspot-messages-loader" data-loader="hs-scriptloader" data-hsjs-portal="6635519" data-hsjs-env="prod" data-hsjs-hublet="na1"></script><script src="./index_files/collectedforms.js.preuzmi" type="text/javascript" id="CollectedForms-6635519" crossorigin="anonymous" data-leadin-portal-id="6635519" data-leadin-env="prod" data-loader="hs-scriptloader" data-hsjs-portal="6635519" data-hsjs-env="prod" data-hsjs-hublet="na1"></script><script async="" defer="" src="./index_files/uwt.js.preuzmi"></script><script src="./index_files/pixel.js.preuzmi" async="" defer=""></script><script async="" src="./index_files/pixel.min.js.preuzmi"></script><script src="./index_files/bat.js.preuzmi" defer=""></script><script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://kinsta.com/blog/what-is-github/#article","isPartOf":{"@id":"https://kinsta.com/blog/what-is-github/"},"author":{"name":"Jeremy Holcombe","@id":"https://kinsta.com/#/schema/person/4eee42881d7b5a73ebb4f58dd5223b21"},"headline":"What Is GitHub? A Beginner&#8217;s Introduction to GitHub","datePublished":"2018-04-20T11:00:51+00:00","dateModified":"2025-08-28T11:09:09+00:00","mainEntityOfPage":{"@id":"https://kinsta.com/blog/what-is-github/"},"wordCount":928,"publisher":{"@id":"https://kinsta.com/#organization"},"image":{"@id":"https://kinsta.com/blog/what-is-github/#primaryimage"},"thumbnailUrl":"https://kinsta.com/wp-content/uploads/2018/04/what-is-github-1-1.png","inLanguage":"en-US"},{"@type":"WebPage","@id":"https://kinsta.com/blog/what-is-github/","url":"https://kinsta.com/blog/what-is-github/","name":"What Is GitHub? A Beginner's Introduction to GitHub","isPartOf":{"@id":"https://kinsta.com/#website"},"primaryImageOfPage":{"@id":"https://kinsta.com/blog/what-is-github/#primaryimage"},"image":{"@id":"https://kinsta.com/blog/what-is-github/#primaryimage"},"thumbnailUrl":"https://kinsta.com/wp-content/uploads/2018/04/what-is-github-1-1.png","datePublished":"2018-04-20T11:00:51+00:00","dateModified":"2025-08-28T11:09:09+00:00","description":"GitHub is a for-profit company offering a cloud-based Git repository that helps developers store, manage, track and control changes to their code.","breadcrumb":{"@id":"https://kinsta.com/blog/what-is-github/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https://kinsta.com/blog/what-is-github/"]}]},{"@type":"ImageObject","inLanguage":"en-US","@id":"https://kinsta.com/blog/what-is-github/#primaryimage","url":"https://kinsta.com/wp-content/uploads/2018/04/what-is-github-1-1.png","contentUrl":"https://kinsta.com/wp-content/uploads/2018/04/what-is-github-1-1.png","width":1460,"height":730,"caption":"what is github"},{"@type":"BreadcrumbList","@id":"https://kinsta.com/blog/what-is-github/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kinsta.com/"},{"@type":"ListItem","position":2,"name":"Resource Center","item":"https://kinsta.com/resources/"},{"@type":"ListItem","position":3,"name":"Blog","item":"https://kinsta.com/blog/"},{"@type":"ListItem","position":4,"name":"Cloud Hosting","item":"https://kinsta.com/topic/cloud-hosting/"},{"@type":"ListItem","position":5,"name":"What Is GitHub? A Beginner&#8217;s Introduction to GitHub"}]},{"@type":"WebSite","@id":"https://kinsta.com/#website","url":"https://kinsta.com/","name":"Kinsta®","description":"Kinsta: Simply better hosting.","publisher":{"@id":"https://kinsta.com/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://kinsta.com/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https://kinsta.com/#organization","name":"Kinsta","alternateName":"Kinsta Inc, Kinsta Ltd","url":"https://kinsta.com/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https://kinsta.com/#/schema/logo/image/","url":"https://kinsta.com/wp-content/uploads/2023/12/kinsta-logo.jpeg","contentUrl":"https://kinsta.com/wp-content/uploads/2023/12/kinsta-logo.jpeg","width":500,"height":500,"caption":"Kinsta"},"image":{"@id":"https://kinsta.com/#/schema/logo/image/"},"sameAs":["https://www.facebook.com/kinstahosting","https://x.com/kinsta","https://www.instagram.com/kinstahosting/","https://www.linkedin.com/company/kinsta/","https://www.pinterest.com/kinstahosting/","https://www.youtube.com/c/Kinsta","https://www.crunchbase.com/organization/kinsta-wordpress-hosting"],"description":"Kinsta: Simply better hosting for WordPress. Fast, secure, scalable, and backed by world-class support. Built to power your growth.","email":"contact@kinsta.com","telephone":"+1 (888) 610-2915","legalName":"Kinsta Inc.","foundingDate":"2013-12-01","numberOfEmployees":{"@type":"QuantitativeValue","minValue":"201","maxValue":"500"}},{"@type":"Person","@id":"https://kinsta.com/#/schema/person/4eee42881d7b5a73ebb4f58dd5223b21","name":"Jeremy Holcombe","image":{"@type":"ImageObject","inLanguage":"en-US","@id":"https://kinsta.com/#/schema/person/image/","url":"https://kinsta.com/avatar/0e17001f3bb37dbbe54fceef9bb547fa?s=96&d=mm&r=g","contentUrl":"https://kinsta.com/avatar/0e17001f3bb37dbbe54fceef9bb547fa?s=96&d=mm&r=g","caption":"Jeremy Holcombe"},"description":"Senior Editor at Kinsta, WordPress Web Developer, and Content Writer. Outside of all things WordPress, I enjoy the beach, golf, and movies. I also have tall people problems.","sameAs":["https://www.linkedin.com/in/jeremyholcombe/"],"url":"https://kinsta.com/blog/author/jeremyholcombe/"}]}</script>
+	<!-- / Yoast SEO Premium plugin. -->
+
+
+<link rel="alternate" type="application/rss+xml" title="Kinsta® » Feed" href="https://kinsta.com/feed/">
+<link rel="stylesheet" id="kinsta-css-style-css" href="./index_files/style.css" type="text/css" media="all">
+<link rel="https://api.w.org/" href="https://kinsta.com/wp-json/"><link rel="alternate" title="JSON" type="application/json" href="https://kinsta.com/wp-json/wp/v2/posts/195479"><link rel="shortlink" href="https://kinsta.com/?p=195479">
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://kinsta.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fkinsta.com%2Fblog%2Fwhat-is-github%2F">
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://kinsta.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fkinsta.com%2Fblog%2Fwhat-is-github%2F&amp;format=xml">
+
+<link rel="alternate" href="https://kinsta.com/blog/what-is-github/" hreflang="x-default">
+<link rel="alternate" href="https://kinsta.com/es/blog/que-es-github/" hreflang="es">
+<link rel="alternate" href="https://kinsta.com/pt/blog/que-github/" hreflang="pt">
+<link rel="alternate" href="https://kinsta.com/de/blog/was-ist-github/" hreflang="de">
+<link rel="alternate" href="https://kinsta.com/fr/blog/base-de-connaissances-github/" hreflang="fr">
+<link rel="alternate" href="https://kinsta.com/it/blog/cosa-e-github/" hreflang="it">
+<link rel="alternate" href="https://kinsta.com/jp/blog/what-is-github/" hreflang="ja">
+<link rel="alternate" href="https://kinsta.com/blog/what-is-github/" hreflang="en">
+<script>window.$kinsta = {"env":"production","maintenanceMode":false,"siteURL":"https:\/\/kinsta.com\/","siteCode":"en","languageCode":"en","restBaseURL":"https:\/\/kinsta.com\/wp-json\/","adminAjaxURL":"https:\/\/kinsta.com\/wp-admin\/admin-ajax.php","themeDirURL":"https:\/\/kinsta.com\/wp-content\/themes\/kinsta\/","uploadDirBaseURL":"https:\/\/kinsta.com\/wp-content\/uploads\/","postURL":{"\/legal\/privacy-policy":"https:\/\/kinsta.com\/legal\/privacy-policy\/","\/legal\/terms-service":"https:\/\/kinsta.com\/legal\/terms-service\/","\/pricing":"https:\/\/kinsta.com\/pricing\/","\/signup":"https:\/\/kinsta.com\/signup\/","\/contact-us":"https:\/\/kinsta.com\/contact-us\/","\/pricing-calculator":"https:\/\/kinsta.com\/pricing-calculator\/","\/application-hosting\/pricing":"https:\/\/kinsta.com\/application-hosting\/pricing\/","\/database-hosting\/pricing":"https:\/\/kinsta.com\/database-hosting\/pricing\/"},"stripe":{"publicKey":"pk_live_r16EiSaRITiPDMKQjLeoOviT"},"currencyRates":{"EUR":0.87113399999999996,"JPY":154.30713635999999},"isSingular":true,"wpPost":{"id":195479,"title":"What Is GitHub? A Beginner&#8217;s Introduction to GitHub","type":"post"}}</script>
+            <script type="application/ld+json" id="wl-jsonld">[{"@context":"http:\/\/schema.org","@id":"http:\/\/data.wordlift.io\/wl0150038\/post\/what-is-github-a-beginners-introduction-to-github-195479","@type":"Thing","description":"At a high level, GitHub is a website and cloud-based service that helps developers store and manage their code, as well as track and control changes to their code. To understand exactly what GitHub is, you need to know two connected principles: Version control Git In this article, we'll first explain those two principles. Then,...","mainEntityOfPage":"https:\/\/kinsta.com\/blog\/what-is-github\/","image":[{"@type":"ImageObject","url":"https:\/\/kinsta.com\/wp-content\/uploads\/2018\/04\/what-is-github-1-1.png","width":1460,"height":730}],"name":"What Is GitHub? A Beginner's Introduction to GitHub","sameAs":["https:\/\/www.wikidata.org\/wiki\/Q364","https:\/\/en.wikipedia.org\/wiki\/GitHub","https:\/\/dbpedia.org\/page\/GitHub"],"url":"https:\/\/kinsta.com\/blog\/what-is-github\/"}]</script><link rel="icon" href="https://kinsta.com/wp-content/uploads/2024/09/cropped-Kinsta-black-favicon-1-32x32.png" sizes="32x32">
+<link rel="icon" href="https://kinsta.com/wp-content/uploads/2024/09/cropped-Kinsta-black-favicon-1-192x192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="https://kinsta.com/wp-content/uploads/2024/09/cropped-Kinsta-black-favicon-1-180x180.png">
+<meta name="msapplication-TileImage" content="https://kinsta.com/wp-content/uploads/2024/09/cropped-Kinsta-black-favicon-1-270x270.png">
+		<style type="text/css" id="wp-custom-css">
+			
+		</style>
+		<link rel="stylesheet" type="text/css" href="./index_files/3453.css"><link rel="stylesheet" type="text/css" href="./index_files/5021.css"><style>.tippy-box[data-animation=fade][data-state=hidden]{opacity:0}[data-tippy-root]{max-width:calc(100vw - 10px)}.tippy-box{position:relative;background-color:#333;color:#fff;border-radius:4px;font-size:14px;line-height:1.4;outline:0;transition-property:transform,visibility,opacity}.tippy-box[data-placement^=top]>.tippy-arrow{bottom:0}.tippy-box[data-placement^=top]>.tippy-arrow:before{bottom:-7px;left:0;border-width:8px 8px 0;border-top-color:initial;transform-origin:center top}.tippy-box[data-placement^=bottom]>.tippy-arrow{top:0}.tippy-box[data-placement^=bottom]>.tippy-arrow:before{top:-7px;left:0;border-width:0 8px 8px;border-bottom-color:initial;transform-origin:center bottom}.tippy-box[data-placement^=left]>.tippy-arrow{right:0}.tippy-box[data-placement^=left]>.tippy-arrow:before{border-width:8px 0 8px 8px;border-left-color:initial;right:-7px;transform-origin:center left}.tippy-box[data-placement^=right]>.tippy-arrow{left:0}.tippy-box[data-placement^=right]>.tippy-arrow:before{left:-7px;border-width:8px 8px 8px 0;border-right-color:initial;transform-origin:center right}.tippy-box[data-inertia][data-state=visible]{transition-timing-function:cubic-bezier(0.54, 1.5, 0.38, 1.11)}.tippy-arrow{width:16px;height:16px;color:#333}.tippy-arrow:before{content:"";position:absolute;border-color:transparent;border-style:solid}.tippy-content{position:relative;padding:5px 9px;z-index:1}
+</style><style>a.wl-context-card{outline:none !important;text-decoration:none !important;box-shadow:none !important}a.wl-context-card:hover,a.wl-context-card:visited{color:#000 !important}.wl-context-card{display:block;color:#000;font-size:1em}.wl-context-card__image{background-size:cover;background-position:center}.wl-context-card__description{display:flex;flex-direction:column}.wl-context-card__description__logo{height:60px;background-position:center;background-size:contain;padding:0.4em;box-sizing:border-box;background-repeat:no-repeat}.wl-context-card__description__text{flex:1 0 content;padding:0.3em 0.6em;text-decoration:none;font-size:0.9em;font-style:normal}.wl-context-card__description__fade{min-height:4em;background:linear-gradient(rgba(255,255,255,0) 0%, #fff 100%);position:absolute;display:block;width:100%;left:0;bottom:0}.wl-context-card--horizontal-image{display:flex;flex-direction:column;min-width:350px;min-height:150px;max-width:350px;max-height:400px}.wl-context-card--horizontal-image .wl-context-card__image{width:100%;height:250px}.wl-context-card--vertical-image{display:flex;flex-direction:row-reverse;max-width:500px;max-height:400px}.wl-context-card--vertical-image .wl-context-card__image{width:200px;height:250px;flex:1 0 auto}.wl-product-context-card .card-content{margin:5px 10px;flex:auto}.wl-product-context-card .card-content .title{font-size:1.2rem;margin:0.3rem 0;letter-spacing:inherit;line-height:inherit;text-transform:inherit}.wl-product-context-card .card-footer{margin:5px 10px;border-top:1px solid #e6e6e6;padding-top:5px;display:flex;flex-direction:row;font-size:0.9rem;letter-spacing:inherit;line-height:inherit;text-transform:inherit;overflow:hidden}.wl-product-context-card .card-footer .col-left{text-align:left;flex-grow:0.5}.wl-product-context-card .card-footer .col-left .discount{font-size:0.85em;color:#767676;white-space:nowrap;overflow:hidden}.wl-product-context-card .card-footer .col-left .discount .regular{text-decoration:line-through}.wl-product-context-card .card-footer .col-left .discount .percent{color:#e02020}.wl-product-context-card .card-footer .col-right{text-align:right;flex-grow:0.5}.wl-product-context-card .card-footer .col-right .star-rating{float:right;font-size:1rem}.wl-product-context-card .card-footer .col-right .star-rating span:before{color:#ffc94a}.wl-product-context-card .card-footer .col-right .reviews{clear:both;font-size:0.85em;color:#767676}.tippy-box[data-theme~=wordlift]{color:#26323d;padding:0;box-shadow:0 0 20px 4px rgba(154,161,177,0.15),0 4px 80px -8px rgba(36,40,47,0.25),0 4px 4px -2px rgba(91,94,105,0.15);background-color:#fff;text-align:left}.tippy-box[data-theme~=wordlift] .tippy-content{padding:0}.tippy-box[data-theme~=wordlift][data-placement^=top]>.tippy-arrow:before{border-top-color:#fff}.tippy-box[data-theme~=wordlift][data-placement^=bottom]>.tippy-arrow:before{border-bottom-color:#fff}.tippy-box[data-theme~=wordlift][data-placement^=left]>.tippy-arrow:before{border-left-color:#fff}.tippy-box[data-theme~=wordlift][data-placement^=right]>.tippy-arrow:before{border-right-color:#fff}.tippy-box[data-theme~=wordlift]>.tippy-backdrop{background-color:#fff}.tippy-box[data-theme~=wordlift]>.tippy-svg-arrow{fill:#fff}
+</style><style>.wordlift-cloud-widget{position:relative}.wordlift-cloud-widget .title{font-size:1.2rem;font-weight:400;margin:0.5rem 0}.wordlift-cloud-widget .cards{display:flex}.wordlift-cloud-widget .cards .card{background:white;flex:1 0 300px;box-sizing:border-box;margin:1rem .25em}@media screen and (min-width: 40em){.wordlift-cloud-widget .cards .card{max-width:calc(50% -  0.5em)}}@media screen and (min-width: 60em){.wordlift-cloud-widget .cards .card{max-width:calc(25% - 0.5em)}}.wordlift-cloud-widget .cards .card a{color:black;text-decoration:none;display:flex;flex-direction:column;width:100%}.wordlift-cloud-widget .cards .card a:focus{outline:none}.wordlift-cloud-widget .cards .card .thumbnail{position:relative;padding-bottom:75%}.wordlift-cloud-widget .cards .card .thumbnail img{display:block;border:0;width:100%;height:100%;position:absolute;object-fit:cover}.wordlift-cloud-widget .cards .card .card-content .title{font-size:0.9rem;margin:0.3rem 0;letter-spacing:inherit;line-height:inherit;text-transform:inherit}.wordlift-faceted,.wordlift-products-navigator{margin:0 15px}.wordlift-faceted .cards,.wordlift-products-navigator .cards{overflow-x:scroll;scroll-behavior:smooth}.wordlift-faceted .cards::-webkit-scrollbar,.wordlift-products-navigator .cards::-webkit-scrollbar{display:none}.wordlift-faceted .cards .card,.wordlift-products-navigator .cards .card{border:1px solid #f5f5f5;border-radius:5px;display:flex}.wordlift-faceted .cards .card .thumbnail img,.wordlift-products-navigator .cards .card .thumbnail img{border-radius:5px 5px 0 0}.wordlift-faceted .cards .card .card-content,.wordlift-products-navigator .cards .card .card-content{margin:5px 10px;flex:auto}.wordlift-faceted .cards .card .card-footer,.wordlift-products-navigator .cards .card .card-footer{margin:5px 10px}.wordlift-faceted .nav-link,.wordlift-products-navigator .nav-link{text-decoration:none !important;cursor:pointer;display:inline-block;background-color:#ffffff;color:black;border-radius:50%;border:1px solid #f2f2f2;box-shadow:0 2px 4px 0 rgba(0,0,0,0.07);position:absolute;top:50%;width:30px;height:30px;text-align:center;outline:0;font-size:12px;line-height:30px}.wordlift-faceted .nav-link:hover,.wordlift-products-navigator .nav-link:hover{background-color:#f2f2f2;color:black}.wordlift-faceted .nav-link.previous,.wordlift-products-navigator .nav-link.previous{left:-15px}.wordlift-faceted .nav-link.next,.wordlift-products-navigator .nav-link.next{right:-15px}.wordlift-navigator .cards{flex-wrap:wrap}.wordlift-faceted .chips{overflow-x:scroll;display:flex}.wordlift-faceted .chips::-webkit-scrollbar{display:none}.wordlift-faceted .chips .chip{font-size:0.8rem;background:#fff;border:1px solid #e8e8e8;padding:8px;border-radius:5px;display:inline-block;margin:2px;cursor:pointer;flex:1 0 auto;flex-grow:inherit}.wordlift-faceted .chips .chip.active{background:#5f6369;border-color:#e8e8e8;color:white}.wordlift-faceted .chips .chip.active:hover{background:#5f6369}.wordlift-faceted .chips .chip:hover{background:#e8e8e8}.wordlift-faceted .card .date{font-size:0.8em;color:#a4a4a4}@media screen and (min-width: 60em){.wordlift-products-navigator .cards .card{max-width:calc(33.33% - 0.5em)}}.wordlift-products-navigator .cards .card .card-content{position:relative}.wordlift-products-navigator .cards .card .card-content .add-cart{width:30px;height:30px;box-shadow:0 2px 10px 0 rgba(0,0,0,0.13);border:solid 1px #f2f2f2;background-color:#ffffff;border-radius:50%;position:absolute;right:5px;margin-top:calc(-15px - 0.3rem)}.wordlift-products-navigator .cards .card .card-content .add-cart:hover{background-color:#f2f2f2}.wordlift-products-navigator .cards .card .card-content .add-cart>*{pointer-events:none}.wordlift-products-navigator .cards .card .card-content .add-cart svg{width:100%;height:auto;padding:20%;box-sizing:border-box}.wordlift-products-navigator .cards .card .card-footer{border-top:1px solid #e6e6e6;display:flex;flex-direction:row;font-size:0.9rem;letter-spacing:inherit;line-height:inherit;text-transform:inherit;overflow:hidden}.wordlift-products-navigator .cards .card .card-footer .col-left{text-align:left;flex-grow:0.5}.wordlift-products-navigator .cards .card .card-footer .col-left .discount{font-size:0.7em;color:#767676;white-space:nowrap;overflow:hidden}.wordlift-products-navigator .cards .card .card-footer .col-left .discount .regular{text-decoration:line-through}.wordlift-products-navigator .cards .card .card-footer .col-left .discount .percent{color:#e02020}.wordlift-products-navigator .cards .card .card-footer .col-right{text-align:right;flex-grow:0.5}.wordlift-products-navigator .cards .card .card-footer .col-right .star-rating{float:right;font-size:0.85rem}.wordlift-products-navigator .cards .card .card-footer .col-right .star-rating span:before{color:#ffc94a}.wordlift-products-navigator .cards .card .card-footer .col-right .reviews{clear:both;font-size:0.7em;color:#767676}
+</style><link rel="stylesheet" type="text/css" href="./index_files/1757.css"><script src="./index_files/26014448.js.preuzmi" type="text/javascript" async="" data-ueto="ueto_9714158433"></script><style type="text/css">html.hs-messages-widget-open.hs-messages-mobile,html.hs-messages-widget-open.hs-messages-mobile body{overflow:hidden!important;position:relative!important}html.hs-messages-widget-open.hs-messages-mobile body{height:100%!important;margin:0!important}#hubspot-messages-iframe-container{display:initial!important;z-index:2147483647;position:fixed!important;bottom:0!important}#hubspot-messages-iframe-container:hover .hs-drag-handle--v2--widget-open--left,#hubspot-messages-iframe-container:hover .hs-drag-handle--v2--widget-open--right{display:flex!important}#hubspot-messages-iframe-container.widget-align-left{left:0!important}#hubspot-messages-iframe-container.widget-align-right{right:0!important}#hubspot-messages-iframe-container.internal{z-index:1016}#hubspot-messages-iframe-container.internal iframe{min-width:108px}#hubspot-messages-iframe-container .hs-shadow-container{display:initial!important;z-index:-1;position:absolute;width:0;height:0;bottom:0;content:""}#hubspot-messages-iframe-container .hs-shadow-container.internal{display:none!important}#hubspot-messages-iframe-container .hs-shadow-container.active{width:400px;height:400px}#hubspot-messages-iframe-container iframe{display:initial!important;width:100%!important;height:100%!important;border:none!important;position:absolute!important;bottom:0!important;right:0!important;background:transparent!important}#hubspot-messages-iframe-container .hs-drag-handle--v2--widget-open--right{bottom:20px;left:-5px;display:none!important}#hubspot-messages-iframe-container .hs-drag-handle--v2--widget-open--left{bottom:20px;right:-5px;display:none!important}.hs-drag-handle{position:absolute;cursor:grab;height:60px;display:none;align-items:center;transition:opacity .5s ease;transition-delay:.5s;opacity:1}.hs-drag-handle--v1--right{right:82px;bottom:16px}.hs-drag-handle--v1--left{left:82px;bottom:16px}.hs-drag-handle--v2--icon-launcher--right{bottom:23px;left:15px}.hs-drag-handle--v2--icon-launcher--left{bottom:23px;right:15px}.hs-drag-handle--v2--ask-me-anything-launcher--right{bottom:20px;left:10px}.hs-drag-handle--v2--ask-me-anything-launcher--left{bottom:20px;right:10px}.hs-drag-handle--v2--hidden--left,.hs-drag-handle--v2--hidden--right{opacity:0!important;pointer-events:none!important;transition:none!important}.hs-drag-overlay{position:absolute;top:0;left:0;right:0;bottom:0;user-select:none;z-index:999;display:none}</style><style id="_goober"> .go2933276541{position:fixed;display:block;width:100%;height:0px;margin:0px;padding:0px;overflow:visible;transform-style:preserve-3d;background:transparent;backface-visibility:hidden;pointer-events:none;left:0px;z-index:9998;}.go2369186930{top:0px;z-index:9999;height:100%;width:100%;}.go1348078617{bottom:0px;}.go2417249464{position:fixed;z-index:9989;}.go3921366393{left:0;bottom:0;}.go3967842156{right:0;bottom:0;}.go613305155{left:0;top:0;}.go471583506{right:0;top:0;}.go3670563033{position:relative;overflow:hidden;display:none;}.go1041095097{display:block;}.go1632949049{position:absolute;pointer-events:none;width:101vw;height:101vh;background:rgba(0,0,0,0.7);opacity:0;z-index:-1;}.go2512015367{z-index:99998;opacity:0.8;visibility:visible;pointer-events:all;cursor:pointer;}.go1432718904{overflow:hidden;}.go812842568{display:block !important;position:static !important;box-sizing:border-box !important;background:transparent !important;border:none;min-height:0px !important;max-height:none !important;margin:0px;padding:0px !important;height:100% !important;width:1px !important;max-width:100% !important;min-width:100% !important;}.go3064412225{z-index:99999;visibility:hidden;position:absolute;inset:50vh auto auto 50%;left:50%;top:50%;transform:translate(-50%,-50%) translateY(100vh);pointer-events:none;max-height:95%;max-width:95%;}.go1656994552{pointer-events:auto !important;visibility:visible;transform:translate(-50%,-50%) translateY(0);transition:transform 0.75s linear(0,0.006,0.023 2.2%,0.096 4.8%,0.532 15.4%,0.72 21%,0.793,0.853 26.7%,0.902,0.941,0.968 36.2%,0.987 39.7%,1 43.7%,1.007 48.3%,1.009 55.3%,1.002 78.2%,1 );}.go456419034{transition:opacity 0.3s ease-in;}.go3128134379{pointer-events:auto !important;visibility:visible !important;max-height:95vh !important;transition:max-height 1s ease-in;}.go494047706{z-index:9999;width:100%;max-height:95%;position:fixed;visibility:hidden;}.go2481764524{z-index:9999;width:100%;max-height:95%;position:fixed;visibility:hidden;bottom:0px;}.go2685733372{visibility:hidden;}.go2985984737{visibility:visible !important;}.go3281949485{pointer-events:auto !important;visibility:visible !important;max-height:95vh !important;transform:none !important;}.go3508454897{z-index:9999;width:100%;max-height:95%;position:fixed;visibility:hidden;transition:transform 1s linear(0,0.006,0.022 2.3%,0.091 5.1%,0.18 7.6%,0.508 16.3%,0.607,0.691,0.762,0.822 28.4%,0.872,0.912 35.1%,0.944 38.9%,0.968 43%,0.985 47.6%,0.996 53.1%,1.001 58.4%,1.003 65.1%,1 );}.go988075951{z-index:9999;position:fixed;left:10px;top:10px;max-height:95vh !important;max-width:95%;visibility:hidden;}.go2699082514{z-index:9999;position:fixed;right:10px;top:10px;max-height:95vh !important;max-width:95%;visibility:hidden;}.go1595992025{z-index:9999;position:fixed;left:10px;bottom:10px;max-height:95vh !important;max-width:95%;visibility:hidden;}.go1222083472{z-index:9999;position:fixed;right:10px;bottom:10px;max-height:95vh !important;max-width:95%;visibility:hidden;}.go722322694{transition:none !important;}.go26732895{cursor:pointer;}.go2083580917{display:flex;justify-content:center;align-items:center;}</style><script type="text/javascript" async="" src="./index_files/f.txt"></script><script async="" src="./index_files/js(3)"></script><script type="text/javascript" async="" src="./index_files/f(1).txt"></script><script type="text/javascript" async="" src="./index_files/f(2).txt"></script><script type="text/javascript" async="" src="./index_files/f(3).txt"></script><script type="text/javascript" async="" src="./index_files/f(4).txt"></script><script type="text/javascript" async="" src="./index_files/f(5).txt"></script><script type="text/javascript" async="" src="./index_files/f(6).txt"></script><script type="text/javascript" async="" src="./index_files/f(7).txt"></script><script type="text/javascript" async="" src="./index_files/f(8).txt"></script><script type="text/javascript" async="" src="./index_files/f(9).txt"></script><script type="text/javascript" async="" src="./index_files/f(10).txt"></script></head>
+
+<body class="post-template-default single single-post postid-195479 single-format-standard wp-embed-responsive object-195479" data-new-gr-c-s-check-loaded="14.1261.0" data-gr-ext-installed=""><div id="hs-web-interactives-top-push-anchor" class="go3670563033"></div>
+
+<a class="skip-to-content" href="https://kinsta.com/blog/what-is-github/#main">
+  Skip to content</a>
+
+
+<div class="site-header">
+    
+
+<header id="nav" class="topbar-container theme--dark spectra-variables">
+    <div class="topbar has-js is-pinned" data-state-search="collapsed" data-state-navbar="expanded" data-state-dropdown="collapsed">
+        <div class="topbar__inner">
+            <div class="topbar__homebar">
+    <a href="https://kinsta.com/" class="topbar__logo" rel="home">
+        <svg class="icon icon--logo" aria-hidden="true" focusable="false" title="Kinsta®"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#logo"></use></svg><span class="screen-reader-text">Kinsta®</span>    </a>
+
+    <a href="https://kinsta.com/blog/what-is-github/#nav" id="nav-toggle" class="topbar__burger" aria-label="Hamburger menu" aria-haspopup="true" aria-expanded="false">
+        <svg class="icon icon--hamburger" aria-hidden="true" focusable="false" title="Navigation"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#hamburger"></use></svg><span class="screen-reader-text">Navigation</span>    </a>
+</div>
+<nav class="megamenu" aria-label="Main menu">
+    <ul class="megamenu__ul">
+                                <li class="megamenu__li megamenu__li--has-children">
+                <button id="megamenu-item-0" class="megamenu__item button button--small button--tertiary megamenu__item--has-children js-megamenu-toggle-button" data-target="#megamenu-item-0__child" aria-expanded="false">
+                    <span class="megamenu__item__title">
+                        Platform                    </span>
+                    <svg class="icon icon--chevron" aria-hidden="true" focusable="false"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#chevron"></use></svg>                </button>
+                
+<div id="megamenu-item-0__child" class="megamenu__dropdown animating" aria-hidden="true" aria-labeledby="megamenu-item-0" style="visibility: visible; transition: 0.18s; opacity: 0; z-index: -2; grid-template-rows: 0fr;">
+    <div class="megamenu__dropdown__inner animating" style="transform: translateX(0px) rotateX(0deg); opacity: 0; transition: 0.18s; filter: blur(17px) hue-rotate(180deg);">
+        <div class="megamenu__dropdown__container">
+    <div class="megamenu__dropdown__columns">
+                    <div class="megamenu__dropdown__column">
+                        <h6 class="megamenu__dropdown__column__title">WordPress highlights</h6>
+                <ul class="megamenu__dropdown__column__list">
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/wordpress-hosting/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Managed hosting for WordPress         </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/wordpress-hosting/migration/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Free site migrations        </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/add-ons/kinsta-automatic-updates/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Automatic Updates        </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/edge-caching/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Edge caching        </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/apm-tool/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            APM tool        </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/add-ons/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            WordPress Add-ons        </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/cloudflare-integration/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Cloudflare integration        </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/wordpress-hosting/security/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Security &amp; backups        </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/kinsta-support/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Expert support        </span>
+            </div>
+</a>
+                </li>
+                    </ul>
+    </div>
+                    <div class="megamenu__dropdown__column">
+                        <h6 class="megamenu__dropdown__column__title">Platform extensions</h6>
+                <ul class="megamenu__dropdown__column__list">
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/application-hosting/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Application hosting        </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/database-hosting/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Database hosting        </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/static-site-hosting/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Static site hosting        </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/devkinsta/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            DevKinsta        </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/docs/kinsta-api/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            API        </span>
+            </div>
+</a>
+                </li>
+                    </ul>
+    </div>
+                    <div class="megamenu__dropdown__column">
+                        <h6 class="megamenu__dropdown__column__title">What's New</h6>
+                <ul class="megamenu__dropdown__column__list">
+                            <li class="megamenu__dropdown__li">
+                    <div class="posts-grid posts-grid--1-cols megamenu__dropdown__item-query">
+<div class="post-preview post-200237 changelog type-changelog status-publish has-post-thumbnail hentry">
+    <a class="post-preview__thumbnail" aria-hidden="true" tabindex="-1" href="https://kinsta.com/changelog/kinsta-api-oct-2025/">
+                        <img width="800" height="400" src="./index_files/featured-image-changelog-ssh-and-sftp-management-800x400.png" class="attachment-kinsta-thumbnail size-kinsta-thumbnail wp-post-image" alt="" aria-hidden="true" tabindex="-1" decoding="async" fetchpriority="high">            </a>
+
+    <div class="post-preview__content">
+        
+<div class="post-preview__title-excerpt">
+    <h2 class="post-preview__title">
+                <a href="https://kinsta.com/changelog/kinsta-api-oct-2025/" class="post-preview__link" tabindex="-1">
+            Manage SSH and SFTP access with the Kinsta API        </a>
+    </h2>
+
+    </div>
+    </div>
+</div>
+</div>                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/changelog/" class="megamenu__dropdown__item button button--tertiary button--small megamenu__dropdown__item--more" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            More changelogs        </span>
+            </div>
+</a>
+                </li>
+                    </ul>
+    </div>
+            </div>
+</div>
+    </div>
+</div>
+            </li>
+                                <li class="megamenu__li megamenu__li--has-children">
+                <button id="megamenu-item-1" class="megamenu__item button button--small button--tertiary megamenu__item--has-children js-megamenu-toggle-button" data-target="#megamenu-item-1__child" aria-expanded="false">
+                    <span class="megamenu__item__title">
+                        Solutions                    </span>
+                    <svg class="icon icon--chevron" aria-hidden="true" focusable="false"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#chevron"></use></svg>                </button>
+                
+<div id="megamenu-item-1__child" class="megamenu__dropdown animating" aria-hidden="true" aria-labeledby="megamenu-item-1" style="visibility: visible; transition: 0.18s; opacity: 0; grid-template-rows: 0fr; z-index: -2;">
+    <div class="megamenu__dropdown__inner animating" style="transform: translateX(0px) rotateX(0deg); opacity: 0; transition: 0.18s; filter: blur(17px) hue-rotate(180deg);">
+        <div class="megamenu__dropdown__container">
+    <div class="megamenu__dropdown__columns">
+                    <div class="megamenu__dropdown__column">
+                        <h6 class="megamenu__dropdown__column__title">Who we serve</h6>
+                <ul class="megamenu__dropdown__column__list">
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/wordpress-hosting/agencies/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Agency        </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/wordpress-hosting/small-business/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Small business        </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/wordpress-hosting/enterprise/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Enterprise        </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/wordpress-hosting/education/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Education        </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/wordpress-hosting/woocommerce/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            WooCommerce store        </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/wordpress-hosting/nonprofits/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Non-profit organization        </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/wordpress-hosting/single-sites/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Single high-resource site        </span>
+            </div>
+</a>
+                </li>
+                    </ul>
+    </div>
+                    <div class="megamenu__dropdown__column">
+                        <h6 class="megamenu__dropdown__column__title">Partnership programs</h6>
+                <ul class="megamenu__dropdown__column__list">
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/affiliates/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Affiliate Program        </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/agency-partner-program/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Agency Partner Program        </span>
+            </div>
+</a>
+                </li>
+                    </ul>
+    </div>
+                    <div class="megamenu__dropdown__column">
+                        <h6 class="megamenu__dropdown__column__title">Case studies</h6>
+                <ul class="megamenu__dropdown__column__list">
+                            <li class="megamenu__dropdown__li">
+                    <div class="posts-grid posts-grid--1-cols megamenu__dropdown__item-query">
+<div class="post-preview post-198056 case_studies type-case_studies status-publish has-post-thumbnail hentry segment-enterprise">
+    <a class="post-preview__thumbnail" aria-hidden="true" tabindex="-1" href="https://kinsta.com/clients/konica-minolta/">
+                        <img width="800" height="400" src="./index_files/case-study-konica-minolta-800x400.png" class="attachment-kinsta-thumbnail size-kinsta-thumbnail wp-post-image" alt="" aria-hidden="true" tabindex="-1" decoding="async">            </a>
+
+    <div class="post-preview__content">
+        
+<div class="post-preview__title-excerpt">
+    <h2 class="post-preview__title">
+                <a href="https://kinsta.com/clients/konica-minolta/" class="post-preview__link" tabindex="-1">
+            Konica Minolta replatforms from enterprise DXP to WordPress with 100% uptime        </a>
+    </h2>
+
+    </div>
+    </div>
+</div>
+</div>                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/clients/" class="megamenu__dropdown__item button button--tertiary button--small megamenu__dropdown__item--more" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            More case studies        </span>
+            </div>
+</a>
+                </li>
+                    </ul>
+    </div>
+            </div>
+</div>
+    </div>
+</div>
+            </li>
+                                <li class="megamenu__li">
+                <a id="megamenu-item-2" href="https://kinsta.com/pricing/" class="megamenu__item button button--small button--tertiary">
+                    <span class="megamenu__item__title">
+                        Pricing                    </span>
+                                    </a>
+                            </li>
+                                <li class="megamenu__li megamenu__li--has-children">
+                <button id="megamenu-item-3" class="megamenu__item button button--small button--tertiary megamenu__item--has-children js-megamenu-toggle-button" data-target="#megamenu-item-3__child" aria-expanded="false">
+                    <span class="megamenu__item__title">
+                        Resources                    </span>
+                    <svg class="icon icon--chevron" aria-hidden="true" focusable="false"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#chevron"></use></svg>                </button>
+                
+<div id="megamenu-item-3__child" class="megamenu__dropdown animating" aria-hidden="true" aria-labeledby="megamenu-item-3" style="visibility: visible; transition: 0.18s; opacity: 1; grid-template-rows: 0fr; z-index: -2;">
+    <div class="megamenu__dropdown__inner animating" style="transform: translateX(0px) rotateX(0deg); opacity: 0; transition: 0.18s; filter: blur(0px) hue-rotate(0deg);">
+        <div class="megamenu__dropdown__container">
+    <div class="megamenu__dropdown__columns">
+                    <div class="megamenu__dropdown__column">
+                        <h6 class="megamenu__dropdown__column__title">Explore</h6>
+                <ul class="megamenu__dropdown__column__list">
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/resources/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Resource Center        </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/blog/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Blog        </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/docs/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Docs        </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/changelog/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Changelog        </span>
+            </div>
+</a>
+                </li>
+                    </ul>
+    </div>
+                    <div class="megamenu__dropdown__column">
+                        <h6 class="megamenu__dropdown__column__title">Tools &amp; insights</h6>
+                <ul class="megamenu__dropdown__column__list">
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/kinsta-alternatives/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Kinsta vs. the competition        </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/tools/" class="megamenu__dropdown__item button button--tertiary button--small" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Development tools        </span>
+            </div>
+</a>
+                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://status.kinsta.com/" target="_blank" class="megamenu__dropdown__item button button--tertiary button--small" rel="noopener noreferrer" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            System Status        </span>
+            </div>
+</a>
+                </li>
+                    </ul>
+    </div>
+                    <div class="megamenu__dropdown__column">
+                        <h6 class="megamenu__dropdown__column__title">Latest Articles</h6>
+                <ul class="megamenu__dropdown__column__list">
+                            <li class="megamenu__dropdown__li">
+                    <div class="posts-grid posts-grid--1-cols megamenu__dropdown__item-query">
+<div class="post-preview post-199518 post type-post status-publish format-standard has-post-thumbnail hentry topic-api topic-wordpress-development wl_entity_type-article">
+    <a class="post-preview__thumbnail" aria-hidden="true" tabindex="-1" href="https://kinsta.com/blog/wordpress-interactivity-api/">
+                        <img width="800" height="400" src="./index_files/how-to-create-interactive-blocks-800x400.png" class="attachment-kinsta-thumbnail size-kinsta-thumbnail wp-post-image" alt="" aria-hidden="true" tabindex="-1" decoding="async" srcset="https://kinsta.com/wp-content/uploads/2025/10/how-to-create-interactive-blocks-800x400.png 800w, https://kinsta.com/wp-content/uploads/2025/10/how-to-create-interactive-blocks-300x150.png 300w, https://kinsta.com/wp-content/uploads/2025/10/how-to-create-interactive-blocks-1024x512.png 1024w, https://kinsta.com/wp-content/uploads/2025/10/how-to-create-interactive-blocks-768x384.png 768w, https://kinsta.com/wp-content/uploads/2025/10/how-to-create-interactive-blocks.png 1470w" sizes="(max-width: 800px) 100vw, 800px">            </a>
+
+    <div class="post-preview__content">
+        
+<div class="post-preview__title-excerpt">
+    <h2 class="post-preview__title">
+                <a href="https://kinsta.com/blog/wordpress-interactivity-api/" class="post-preview__link" tabindex="-1">
+            Unlocking new possibilities with the WordPress Interactivity API        </a>
+    </h2>
+
+    </div>
+    </div>
+</div>
+</div>                </li>
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/blog/" class="megamenu__dropdown__item button button--tertiary button--small megamenu__dropdown__item--more" tabindex="-1">
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            More blog posts        </span>
+            </div>
+</a>
+                </li>
+                    </ul>
+    </div>
+            </div>
+</div>
+    </div>
+</div>
+            </li>
+                                <li class="megamenu__li megamenu__li--has-children">
+                <button id="megamenu-item-4" class="megamenu__item button button--small button--tertiary megamenu__item--has-children js-megamenu-toggle-button" data-target="#megamenu-item-4__child" aria-expanded="false">
+                    <span class="megamenu__item__title">
+                        Contact                    </span>
+                    <svg class="icon icon--chevron" aria-hidden="true" focusable="false"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#chevron"></use></svg>                </button>
+                
+<div id="megamenu-item-4__child" class="megamenu__dropdown animating" aria-hidden="true" aria-labeledby="megamenu-item-4" style="visibility: visible; transition: 0.18s; opacity: 0; grid-template-rows: 0fr; z-index: -2;">
+    <div class="megamenu__dropdown__inner animating" style="transform: translateX(0px) rotateX(0deg); opacity: 0; transition: 0.18s; filter: blur(17px) hue-rotate(180deg);">
+        <div class="megamenu__dropdown__container">
+    <div class="megamenu__dropdown__columns">
+                    <div class="megamenu__dropdown__column">
+                    <ul class="megamenu__dropdown__column__list">
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/contact-us/" class="megamenu__dropdown__item button button--tertiary button--small megamenu__dropdown__item__contact__button" tabindex="-1">
+            <div class="megamenu__dropdown__item__prefix" aria-hidden="true">
+            <span class="megamenu__item__icon"><svg class="icon icon--paperplane-alt" aria-hidden="true" focusable="false"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#paperplane-alt"></use></svg></span>        </div>
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Contact us        </span>
+                    <span class="megamenu__dropdown__item__description">
+                Via phone, email or WhatsApp            </span>
+            </div>
+</a>
+                </li>
+                    </ul>
+    </div>
+                    <div class="megamenu__dropdown__column">
+                    <ul class="megamenu__dropdown__column__list">
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://kinsta.com/talk-to-sales/" class="megamenu__dropdown__item button button--tertiary button--small megamenu__dropdown__item__contact__button" tabindex="-1">
+            <div class="megamenu__dropdown__item__prefix" aria-hidden="true">
+            <span class="megamenu__item__icon"><svg class="icon icon--calendar-alt" aria-hidden="true" focusable="false"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#calendar-alt"></use></svg></span>        </div>
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Talk to sales        </span>
+                    <span class="megamenu__dropdown__item__description">
+                Talk to one of our hosting experts            </span>
+            </div>
+</a>
+                </li>
+                    </ul>
+    </div>
+                    <div class="megamenu__dropdown__column">
+                    <ul class="megamenu__dropdown__column__list">
+                            <li class="megamenu__dropdown__li">
+                    <a href="https://community.kinsta.com/" class="megamenu__dropdown__item button button--tertiary button--small megamenu__dropdown__item__contact__button" tabindex="-1">
+            <div class="megamenu__dropdown__item__prefix" aria-hidden="true">
+            <span class="megamenu__item__icon"><svg class="icon icon--chat-alt" aria-hidden="true" focusable="false"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#chat-alt"></use></svg></span>        </div>
+        <div class="megamenu__dropdown__item__text">
+        <span class="megamenu__dropdown__item__title">
+            Ask the community        </span>
+                    <span class="megamenu__dropdown__item__description">
+                The Kinsta community is here to help            </span>
+            </div>
+</a>
+                </li>
+                    </ul>
+    </div>
+            </div>
+</div>
+    </div>
+</div>
+            </li>
+            </ul>
+</nav>
+
+<div class="topbar__actions">
+            <!-- <div class="topbar__search" id="search-form-container"> -->
+            <form class="topbar__search" method="get" action="https://kinsta.com/" data-hs-cf-bound="true">
+                <label>
+                    <span class="screen-reader-text">Search</span>
+                    <input name="s" type="text" required="required" value="" placeholder="Search…" aria-hidden="true" tabindex="-1">                </label>
+                <button class="button button--tertiary button--small topbar__search__icon" aria-label="Search" aria-expanded="false">
+                    <svg class="icon icon--search" aria-hidden="true" focusable="false"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#search"></use></svg>                </button>
+            </form>
+        <!-- </div> -->
+    
+                    <a href="https://my.kinsta.com/login/?lang=en" class="topbar__actions__item button button--small topbar__hidden-small button--tertiary">
+            Login        </a>
+                    <a href="https://kinsta.com/signup/wp/" class="topbar__actions__item button button--small button--primary">
+            Try for free        </a>
+    </div>
+        </div>
+    </div>
+</header>
+
+<script type="text/javascript" src="./index_files/early-load.js.preuzmi"></script></div>
+
+<main id="main">
+
+
+<link rel="stylesheet" href="./index_files/article-dual-sidebar.css"><article class="post-195479 post type-post status-publish format-standard has-post-thumbnail hentry topic-cloud-hosting topic-online-marketing-tips wl_entity_type-thing">
+            
+<div class="article-title container container--narrow">
+            
+    <nav class="breadcrumbs breadcrumbs--only-last" aria-label="Breadcrumbs">
+        <ol>
+                                            <li class="breadcrumbs__li">
+                                            <a href="https://kinsta.com/" class="breadcrumbs__link">
+                            Home                        </a>
+                                    </li>
+                                            <li class="breadcrumbs__li">
+                                            <a href="https://kinsta.com/resources/" class="breadcrumbs__link">
+                            Resource Center                        </a>
+                                    </li>
+                                            <li class="breadcrumbs__li">
+                                            <a href="https://kinsta.com/blog/" class="breadcrumbs__link">
+                            Blog                        </a>
+                                    </li>
+                                            <li class="breadcrumbs__li is-parent">
+                                            <a href="https://kinsta.com/topic/cloud-hosting/" class="breadcrumbs__link">
+                            Cloud Hosting                        </a>
+                                    </li>
+                                            <li class="breadcrumbs__li is-current">
+                                            <span class="breadcrumbs__link" aria-current="true">
+                            What Is GitHub? A Beginner’s Introduction to GitHub                        </span>
+                                    </li>
+                    </ol>
+    </nav>
+    
+            <h1 class="article-title__title">
+            What Is GitHub? A Beginner’s Introduction to GitHub        </h1>
+    
+    
+            <dl class="article-title__meta">
+                            <div class="article-title__meta__item">
+                                        <dt class="article-title__meta__label screen-reader-text">Author</dt>
+                    <dd class="article-title__meta__value"><a href="https://kinsta.com/blog/author/jeremyholcombe/" title="Posts by Jeremy Holcombe" rel="author">Jeremy Holcombe</a></dd>
+                </div>
+                            <div class="article-title__meta__item">
+                                        <dt class="article-title__meta__label">Updated</dt>
+                    <dd class="article-title__meta__value">August 28, 2025</dd>
+                </div>
+                    </dl>
+    
+    
+            <img width="1024" height="512" src="./index_files/what-is-github-1-1-1024x512.png" class="article-title__featured-image wp-post-image" alt="what is github" loading="eager" decoding="async" srcset="https://kinsta.com/wp-content/uploads/2018/04/what-is-github-1-1-1024x512.png 1024w, https://kinsta.com/wp-content/uploads/2018/04/what-is-github-1-1-300x150.png 300w, https://kinsta.com/wp-content/uploads/2018/04/what-is-github-1-1-768x384.png 768w, https://kinsta.com/wp-content/uploads/2018/04/what-is-github-1-1-360x180.png 360w, https://kinsta.com/wp-content/uploads/2018/04/what-is-github-1-1.png 1460w" sizes="(max-width: 1024px) 100vw, 1024px">    </div>
+    
+    <div class="article-dual-sidebar has-cta has-toc has-download">
+        <div class="article-dual-sidebar__before">
+            <div class="sidebar"></div>        </div>
+
+        <div class="js-anchor-hashes article-dual-sidebar__content" id="post-content-195479">
+            <kinsta-language-notice></kinsta-language-notice>
+            <div class="user-content post-content">
+                <p>At a high level, GitHub is a website and cloud-based service that helps developers store and manage their code, as well as track and control changes to their code. To understand exactly what GitHub is, you need to know two connected principles:</p>
+<ul>
+<li>Version control</li>
+<li>Git</li>
+</ul>
+<p>In this article, we’ll first explain those two principles. Then, we’ll dig into more about GitHub and how you can actually use GitHub to work with WordPress and/or Kinsta.</p>
+<kinsta-video src="https://www.youtube.com/watch?v=21Gl97tkbHU"><div class="kinsta-video"><div class="kinsta-video__player"><div aria-label="Video player" class="kinsta-video__player__inner" style="width: 100%; height: 100%;"><div class="react-player__preview" tabindex="-1" style="width: 100%; height: 100%; background-size: cover; background-position: center center; cursor: pointer; display: flex; align-items: center; justify-content: center; background-image: url(&quot;https://i3.ytimg.com/vi/21Gl97tkbHU/maxresdefault.jpg&quot;);"><button class="video-play-button video-play-button--play" type="button"><span class="screen-reader-text">Play video</span></button></div></div></div></div></kinsta-video>
+<h2 id="what-is-version-control" class="has-anchor-hash">What Is Version Control?<a class="anchor-hash" href="https://kinsta.com/blog/what-is-github/#what-is-version-control" tabindex="-1" aria-hidden="true"><svg class="icon icon--link" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#link"></use></svg></a></h2>
+<p>Version control helps developers track and manage changes to a software project’s code. As a software project grows, version control becomes essential. Take WordPress…</p>
+<p>At this point, WordPress is a pretty big project. If a core developer wanted to work on one specific part of the WordPress codebase, it wouldn’t be safe or efficient to have them directly edit the “official” source code.</p>
+<p>Instead, version control lets developers safely work through <strong>branching</strong> and <strong>merging</strong>.</p>
+<p>With <strong>branching</strong>, a developer duplicates part of the source code (called the <strong>repository</strong>). The developer can then safely make changes to that part of the code without affecting the rest of the project.</p>
+<p>Then, once the developer gets his or her part of the code working properly, he or she can <strong>merge</strong> that code back into the main source code to make it official.</p>
+<p>All of these changes are then tracked and can be reverted if need be.</p>
+<h2 id="what-is-git" class="has-anchor-hash">What Is Git?<a class="anchor-hash" href="https://kinsta.com/blog/what-is-github/#what-is-git" tabindex="-1" aria-hidden="true"><svg class="icon icon--link" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#link"></use></svg></a></h2>
+<p>Git is a <strong>specific open-source version control system</strong> created by Linus Torvalds in 2005.</p>
+<p>Specifically, Git is a <strong>distributed version control system</strong>, which means that the entire codebase and history is available on every developer’s computer, which allows for easy branching and merging.</p>
+<p>According to a <a href="https://insights.stackoverflow.com/survey/2018/#work-version-control" target="_blank" rel="noopener noreferrer">Stack Overflow developer survey</a>, over 87% of developers use Git.</p>
+<h2 id="what-is-github" class="has-anchor-hash">What Is GitHub?<a class="anchor-hash" href="https://kinsta.com/blog/what-is-github/#what-is-github" tabindex="-1" aria-hidden="true"><svg class="icon icon--link" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#link"></use></svg></a></h2>
+<p>GitHub is a for-profit company that offers a cloud-based Git repository hosting service. Essentially, it makes it a lot easier for individuals and teams to use Git for version control and collaboration.</p>
+<p>GitHub’s interface is user-friendly enough so even novice coders can take advantage of Git. Without GitHub, using Git generally requires a bit more technical savvy and use of the command line.</p>
+<p>GitHub is so user-friendly, though, that some people even use GitHub to manage other types of projects – <a href="http://braythwayt.com/2015/01/29/how-i-write-books-with-github-and-leanpub.html" target="_blank" rel="noopener noreferrer">like writing books</a>.</p>
+<p>Additionally, anyone can sign up and host a public code repository for free, which makes GitHub especially popular with open-source projects.</p>
+<p>As a company, GitHub makes money by selling hosted private code repositories, as well as other business-focused plans that make it easier for organizations to manage team members and security. We utilize Github extensively at Kinsta to manage and develop internal projects.</p>
+<figure id="attachment_23514" aria-describedby="caption-attachment-23514" style="width: 1010px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-23514" src="./index_files/what-is-github-0.png" alt="The GitHub homepage" width="1010" height="566" srcset="https://kinsta.com/wp-content/uploads/2018/04/what-is-github-0.png 1010w, https://kinsta.com/wp-content/uploads/2018/04/what-is-github-0-300x168.png 300w, https://kinsta.com/wp-content/uploads/2018/04/what-is-github-0-768x430.png 768w" sizes="auto, (max-width: 1010px) 100vw, 1010px"><figcaption id="caption-attachment-23514" class="wp-caption-text">The GitHub homepage</figcaption></figure>
+<aside data-0ehj="VWFPc3RiVHpFbTZ5TFhN" data-802="LUNaY2xJZHA5RlBYcnpCT05qbg==" data-f="a0Y2SkR2cFllaFptdWpOQlh3V2ww" data-tk="NGFPMVVnOU5HUWw=" class="WzIyMDEzLDIxOTY0XQ==" data-r3koi="Im1pZGRsZSI=|ImVuX1VTIg==" id="MTk1NDc5" data-1="TGMtNkRNUmRLR05Iazc="><div style="all: initial;"><template shadowrootmode="closed"><style>.tag{align-items:center;border:1px solid;border-radius:.25rem;display:inline-flex;font-size:.875rem;font-style:normal;font-weight:600;gap:.25rem;line-height:175%;padding:.25rem .75rem}.tag.tag-neutral{background:#f5ede9;border-color:#7d66654d;color:#4c4243}.tag.tag-neutral-dark{background:#181516;border-color:#ad928c4d;color:#c4aba4}.tag.tag-red{background:#fee9e5;border-color:#d900064d;color:#8d0611}.tag.tag-red-dark{background:#2d0b11;border-color:#d900064d;color:#ff5449}.tag.tag-green{background:#c1feba;border-color:#077c354d;color:#0b4e2b}.tag.tag-green-dark{background:#091a11;border-color:#0793394d;color:#01cc39}.tag.tag-yellow{background:#feee95;border-color:#ae51004d;color:#723108}.tag.tag-yellow-dark{background:#24110a;border-color:#c765004d;color:#fe9800}.tag.tag-orange{background:#feeadb;border-color:#cc2e004d;color:#a92200}.tag.tag-orange-dark{background:#2a0e0b;border-color:#ee3c004d;color:#ff6728}.tag.tag-small{padding:.125rem .5rem}.tag.tag-absolute{left:40px;margin-bottom:0;position:absolute;top:20px}.tag.tag-relative{left:0;margin-bottom:20px;position:relative;top:0}@media screen and (max-width:45rem){.tag.tag-absolute{left:0;margin-bottom:20px;position:relative;top:0}}.button{align-items:center;border:1px solid;border-radius:.375rem;border-radius:var(--ace-radius-m);cursor:pointer;display:inline-flex;font-family:Pathway Extreme,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif;font-size:1rem;font-size:var(--ace-size-16);font-weight:500;height:-moz-fit-content;height:fit-content;line-height:1.5;max-width:100%;padding:.75rem 1.5rem;padding:var(--ace-size-12) var(--ace-size-24);text-align:center;-webkit-text-decoration:none;text-decoration:none;text-transform:none;transition-duration:.1s;transition-property:background,color,border-color;white-space:normal;width:-moz-fit-content;width:fit-content;word-break:break-word}.button:focus,.button:focus-visible{outline:4px solid #d900064d;outline-offset:0}.button.button-primary{background:#1c1819;background:var(--ace-color-dark-strong);border-color:#1c1819;border-color:var(--ace-color-dark-strong);color:#f2e9e3;color:var(--ace-color-light-strong)}.button.button-primary:hover{color:#dac6bd;color:var(--ace-color-light-medium)}.button.button-primary:focus,.button.button-primary:focus-visible,.button.button-primary:hover{background:#363132;background:var(--ace-color-dark-medium);border-color:#363132;border-color:var(--ace-color-dark-medium)}.button.button-primary:active{background:#4c4243;background:var(--ace-color-dark-weak);border-color:#4c4243;border-color:var(--ace-color-dark-weak)}.button.button-primary-outline{background:#0000;border-color:#363132;border-color:var(--ace-color-dark-medium);color:#1c1819;color:var(--ace-color-dark-strong)}.button.button-primary-outline:hover{border-color:#1c1819;border-color:var(--ace-color-dark-strong);color:#363132;color:var(--ace-color-dark-medium)}.button.button-primary-outline:focus,.button.button-primary-outline:focus-visible{background:#fff;background:var(--ace-color-white);color:#363132;color:var(--ace-color-dark-medium)}.button.button-primary-outline:active{border-color:#4c4243;border-color:var(--ace-color-dark-weak);color:#4c4243;color:var(--ace-color-dark-weak)}.button.button-primary-plain{background:#0000;border-color:#0000;color:#1c1819;color:var(--ace-color-dark-strong)}.button.button-primary-plain:hover{color:#4c4243;color:var(--ace-color-dark-weak)}.button.button-primary-plain:focus,.button.button-primary-plain:focus-visible{background:#f5ede9;background:var(--ace-color-text-light-medium-2);color:#363132;color:var(--ace-color-dark-medium)}.button.button-primary-plain:active{background:#eaddd5;background:var(--ace-color-text-light-medium);color:#4c4243;color:var(--ace-color-dark-weak)}.button.button-secondary{background:#f2e9e3;background:var(--ace-color-light-strong);border-color:#0000;color:#0e0d0e;color:var(--ace-color-dark-text-strong)}.button.button-secondary:focus,.button.button-secondary:focus-visible,.button.button-secondary:hover{background:#dac6bd;background:var(--ace-color-light-medium);color:#252122;color:var(--ace-color-dark-text-medium)}.button.button-secondary:active{background:#c4aba4;background:var(--ace-color-light-weak);color:#453d3e;color:var(--ace-color-dark-text-weak)}.button.button-secondary-outline{background:#0000;border-color:#947976;border-color:var(--ace-color-light-border-strong);color:#fff;color:var(--ace-color-white)}.button.button-secondary-outline:hover{border-color:#f2e9e3;border-color:var(--ace-color-light-strong);color:#dac6bd;color:var(--ace-color-light-medium)}.button.button-secondary-outline:focus,.button.button-secondary-outline:focus-visible{background:#fff;background:var(--ace-color-white);color:#dac6bd;color:var(--ace-color-light-medium)}.button.button-secondary-outline:active{border-color:#c4aba4;border-color:var(--ace-color-light-weak);color:#dac6bd;color:var(--ace-color-light-medium)}.button.button-secondary-plain{background:#0000;border-color:#0000;color:#fff;color:var(--ace-color-white)}.button.button-secondary-plain:hover{color:#dac6bd;color:var(--ace-color-light-medium)}.button.button-secondary-plain:focus,.button.button-secondary-plain:focus-visible{background:#252122;background:var(--ace-color-dark-text-medium);color:#dac6bd;color:var(--ace-color-light-medium)}.button.button-secondary-plain:active{background:#453d3e;background:var(--ace-color-dark-text-weak);color:#ad928c;color:var(--ace-color-text-light-weak-2)}.button.button-xs{font-size:.75rem;font-size:var(--ace-size-12);padding:.25rem .75rem;padding:var(--ace-size-4) var(--ace-size-12)}.button.button-sm,.button.button-xs{border-radius:.25rem;border-radius:var(--ace-radius-s)}.button.button-sm{font-size:.875rem;font-size:var(--ace-size-14);padding:.5rem 1rem;padding:var(--ace-size-8) var(--ace-size-16)}.button.button-lg{border-radius:.375rem;border-radius:var(--ace-radius-m);font-size:1.25rem;font-size:var(--ace-size-20);padding:1rem 2rem;padding:var(--ace-size-16) var(--ace-size-32)}.button-group{display:flex;flex-wrap:wrap;gap:10px;justify-content:inherit;width:100%}.bg-white{background-color:#f4ece8;background-color:var(--ace-color-light);color:#090707;color:var(--ace-color-dark)}.bg-dark{background-color:#090707;background-color:var(--ace-color-dark)}.bg-app,.bg-dark{color:#f4ece8;color:var(--ace-color-light)}.bg-app{background-color:#301b1b;background-color:var(--ace-color-brand-app)}.bg-wordpress{background-color:#1d1d38;background-color:var(--ace-color-brand-wordpress)}.bg-database,.bg-wordpress{color:#f4ece8;color:var(--ace-color-light)}.bg-database{background-color:#152816;background-color:var(--ace-color-brand-database)}.bg-static{background-color:#291f10;background-color:var(--ace-color-brand-static);color:#f4ece8;color:var(--ace-color-light)}.text-highlight-cyan{background-color:#ffa06c;background-color:var(--ace-color-highlight-light);color:inherit}.text-highlight-blue-dark{background-color:#ff955e;background-color:var(--ace-color-highlight-dark);color:#f4ece8;color:var(--ace-color-light)}.text-highlight-light{background-color:#ffa06c;background-color:var(--ace-color-highlight-light);color:#363132;color:var(--ace-color-dark-medium)}.text-highlight-dark{background-color:#ff955e;background-color:var(--ace-color-highlight-dark);color:#181516}.container{align-items:flex-start;display:flex;flex-direction:column;height:100%;justify-content:center;max-width:1100px;padding:2.5rem;position:relative}.container.container-centered{align-items:center;text-align:center}.container.row{align-items:center;flex-direction:row;flex-wrap:wrap-reverse;gap:2rem}.container.row.mincontainer{padding:.9rem}.container.row.glass{padding-inline:2rem}.container.row.reverse{flex-direction:row-reverse}.container.row.container-wide{padding-left:3rem;padding-right:0}@media screen and (max-width:45rem){.container.row,.container.row.container-wide{padding-inline:2rem}}.container.glass{backdrop-filter:blur(14px);background:#ffffff1a;border-radius:8px;box-shadow:0 5px 7px #00000040;margin:2rem}@media screen and (max-width:45rem){.container{padding:2rem}}.flex{display:flex;flex-direction:column}.flex.flex-centered{align-items:center}.col-3{flex:0 0 calc(25% - 1rem);justify-content:inherit;max-width:calc(25% - 1rem)}@media screen and (max-width:45rem){.col-3{flex:0 0 100%;max-width:100%}}.col-4{flex:0 0 calc(33.33333% - 1rem);justify-content:inherit;max-width:calc(33.33333% - 1rem)}@media screen and (max-width:45rem){.col-4{flex:0 0 100%;max-width:100%}}.col-5{flex:0 0 calc(41.66667% - 1rem);justify-content:inherit;max-width:calc(41.66667% - 1rem)}@media screen and (max-width:45rem){.col-5{flex:0 0 100%;max-width:100%}}.col-6{flex:0 0 calc(50% - 1rem);justify-content:inherit;max-width:calc(50% - 1rem)}@media screen and (max-width:45rem){.col-6{flex:0 0 100%;max-width:100%}}.col-7{flex:0 0 calc(58.33333% - 1rem);justify-content:inherit;max-width:calc(58.33333% - 1rem)}@media screen and (max-width:45rem){.col-7{flex:0 0 100%;max-width:100%}}.col-8{flex:0 0 calc(66.66667% - 1rem);justify-content:inherit;max-width:calc(66.66667% - 1rem)}@media screen and (max-width:45rem){.col-8{flex:0 0 100%;max-width:100%}}.col-9{flex:0 0 calc(75% - 1rem);justify-content:inherit;max-width:calc(75% - 1rem)}@media screen and (max-width:45rem){.col-9{flex:0 0 100%;max-width:100%}.col-mobile{display:none}}.img{width:100%}.background-image{background-image:var(--ace-background-image);background-position:50%;background-repeat:no-repeat;background-size:cover}.mincontainer .img{border-radius:8px}.block-0{margin-block:0}@media screen and (max-width:45rem){.block-0{margin-block:0}}.block-1{margin-block:1rem}@media screen and (max-width:45rem){.block-1{margin-block:0}}.block-2{margin-block:2rem}@media screen and (max-width:45rem){.block-2{margin-block:0}}.block-3{margin-block:3rem}@media screen and (max-width:45rem){.block-3{margin-block:0}}.block-4{margin-block:4rem}@media screen and (max-width:45rem){.block-4{margin-block:0}}.block-5{margin-block:5rem}@media screen and (max-width:45rem){.block-5{margin-block:0}}.block-6{margin-block:6rem}@media screen and (max-width:45rem){.block-6{margin-block:0}}.block-7{margin-block:7rem}@media screen and (max-width:45rem){.block-7{margin-block:0}}.block-8{margin-block:8rem}@media screen and (max-width:45rem){.block-8{margin-block:0}}.block-9{margin-block:9rem}@media screen and (max-width:45rem){.block-9{margin-block:0}}.block-10{margin-block:10rem}@media screen and (max-width:45rem){.block-10{margin-block:0}}.article-wide{margin-left:-3rem;width:calc(100% + 6rem)}@media screen and (max-width:51rem){.article-wide{margin-left:0;width:100%}}.rounded{border-radius:.5rem}.article-normal{width:100%}h1,h2,h3,h4,h5,h6{font-family:Reckless Neue,Didot,Bodoni MT,"Noto Serif Display",URW Palladio L,P052,Sylfaen,serif;font-weight:300}.container{font-family:Pathway Extreme,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif}a{color:#ff6728;color:var(--ace-color-link-dark)}.bg-white a{color:#ff5718;color:var(--ace-color-link-light)}.title{line-height:1.1;margin:0}.text,.title{color:inherit;word-break:break-word}.text{line-height:1.5;margin-bottom:1.3rem;white-space:pre-line}.wysiwyg,.wysiwyg p{margin-block:0}.text-highlight{border-radius:.25rem;display:inline-block;margin-top:.1rem;padding:.2rem .4rem;-webkit-text-decoration:none;text-decoration:none;white-space:nowrap}.font-size-1{font-size:1rem}@media screen and (max-width:45rem){.font-size-1{font-size:.85rem}}.font-size-2{font-size:1.125rem}@media screen and (max-width:45rem){.font-size-2{font-size:.95625rem}}.font-size-3{font-size:1.25rem}@media screen and (max-width:45rem){.font-size-3{font-size:1.0625rem}}.font-size-4{font-size:1.375rem}@media screen and (max-width:45rem){.font-size-4{font-size:1.16875rem}}.font-size-5{font-size:1.5rem}@media screen and (max-width:45rem){.font-size-5{font-size:1.275rem}}.font-size-6{font-size:1.625rem}@media screen and (max-width:45rem){.font-size-6{font-size:1.38125rem}}.font-size-7{font-size:1.75rem}@media screen and (max-width:45rem){.font-size-7{font-size:1.4875rem}}.font-size-8{font-size:1.875rem}@media screen and (max-width:45rem){.font-size-8{font-size:1.59375rem}}.font-size-9{font-size:2rem}@media screen and (max-width:45rem){.font-size-9{font-size:1.7rem}}.font-size-10{font-size:2.125rem}@media screen and (max-width:45rem){.font-size-10{font-size:1.80625rem}}.font-size-11{font-size:2.25rem}@media screen and (max-width:45rem){.font-size-11{font-size:1.9125rem}}.font-size-12{font-size:2.375rem}@media screen and (max-width:45rem){.font-size-12{font-size:2.01875rem}}.font-size-13{font-size:2.5rem}@media screen and (max-width:45rem){.font-size-13{font-size:2.125rem}}.font-size-14{font-size:2.625rem}@media screen and (max-width:45rem){.font-size-14{font-size:2.23125rem}}.font-size-15{font-size:2.75rem}@media screen and (max-width:45rem){.font-size-15{font-size:2.3375rem}}.font-size-16{font-size:2.875rem}@media screen and (max-width:45rem){.font-size-16{font-size:2.44375rem}}.font-size-17{font-size:3rem}@media screen and (max-width:45rem){.font-size-17{font-size:2.55rem}}.font-size-18{font-size:3.125rem}@media screen and (max-width:45rem){.font-size-18{font-size:2.65625rem}}.font-size-19{font-size:3.25rem}@media screen and (max-width:45rem){.font-size-19{font-size:2.7625rem}}.font-size-20{font-size:3.375rem}@media screen and (max-width:45rem){.font-size-20{font-size:2.86875rem}}.font-size-21{font-size:3.5rem}@media screen and (max-width:45rem){.font-size-21{font-size:2.975rem}}.font-size-22{font-size:3.625rem}@media screen and (max-width:45rem){.font-size-22{font-size:3.08125rem}}.font-size-23{font-size:3.75rem}@media screen and (max-width:45rem){.font-size-23{font-size:3.1875rem}}.font-size-24{font-size:3.875rem}@media screen and (max-width:45rem){.font-size-24{font-size:3.29375rem}}.font-size-25{font-size:4rem}@media screen and (max-width:45rem){.font-size-25{font-size:3.4rem}}.font-size-26{font-size:4.125rem}@media screen and (max-width:45rem){.font-size-26{font-size:3.50625rem}}.font-size-27{font-size:4.25rem}@media screen and (max-width:45rem){.font-size-27{font-size:3.6125rem}}.font-size-28{font-size:4.375rem}@media screen and (max-width:45rem){.font-size-28{font-size:3.71875rem}}.font-size-29{font-size:4.5rem}@media screen and (max-width:45rem){.font-size-29{font-size:3.825rem}}.font-size-30{font-size:4.625rem}@media screen and (max-width:45rem){.font-size-30{font-size:3.93125rem}}.font-size-31{font-size:4.75rem}@media screen and (max-width:45rem){.font-size-31{font-size:4.0375rem}}.font-size-32{font-size:4.875rem}@media screen and (max-width:45rem){.font-size-32{font-size:4.14375rem}}.font-size-33{font-size:5rem}@media screen and (max-width:45rem){.font-size-33{font-size:4.25rem}}.font-size-34{font-size:5.125rem}@media screen and (max-width:45rem){.font-size-34{font-size:4.35625rem}}.font-size-35{font-size:5.25rem}@media screen and (max-width:45rem){.font-size-35{font-size:4.4625rem}}.font-size-36{font-size:5.375rem}@media screen and (max-width:45rem){.font-size-36{font-size:4.56875rem}}.font-size-37{font-size:5.5rem}@media screen and (max-width:45rem){.font-size-37{font-size:4.675rem}}.font-size-38{font-size:5.625rem}@media screen and (max-width:45rem){.font-size-38{font-size:4.78125rem}}.font-size-39{font-size:5.75rem}@media screen and (max-width:45rem){.font-size-39{font-size:4.8875rem}}.font-size-40{font-size:5.875rem}@media screen and (max-width:45rem){.font-size-40{font-size:4.99375rem}}.font-size-41{font-size:6rem}@media screen and (max-width:45rem){.font-size-41{font-size:5.1rem}}.font-size-42{font-size:6.125rem}@media screen and (max-width:45rem){.font-size-42{font-size:5.20625rem}}.font-size-43{font-size:6.25rem}@media screen and (max-width:45rem){.font-size-43{font-size:5.3125rem}}.font-size-44{font-size:6.375rem}@media screen and (max-width:45rem){.font-size-44{font-size:5.41875rem}}.font-size-45{font-size:6.5rem}@media screen and (max-width:45rem){.font-size-45{font-size:5.525rem}}.font-size-46{font-size:6.625rem}@media screen and (max-width:45rem){.font-size-46{font-size:5.63125rem}}.font-size-47{font-size:6.75rem}@media screen and (max-width:45rem){.font-size-47{font-size:5.7375rem}}.font-size-48{font-size:6.875rem}@media screen and (max-width:45rem){.font-size-48{font-size:5.84375rem}}.font-size-49{font-size:7rem}@media screen and (max-width:45rem){.font-size-49{font-size:5.95rem}}.font-size-50{font-size:7.125rem}@media screen and (max-width:45rem){.font-size-50{font-size:6.05625rem}}.font-size-51{font-size:7.25rem}@media screen and (max-width:45rem){.font-size-51{font-size:6.1625rem}}.paragraph-size-1{font-size:.7rem}@media screen and (max-width:45rem){.paragraph-size-1{font-size:.595rem}}.paragraph-size-2{font-size:.8rem}@media screen and (max-width:45rem){.paragraph-size-2{font-size:.68rem}}.paragraph-size-3{font-size:.9rem}@media screen and (max-width:45rem){.paragraph-size-3{font-size:.765rem}}.paragraph-size-4{font-size:1rem}@media screen and (max-width:45rem){.paragraph-size-4{font-size:.85rem}}.paragraph-size-5{font-size:1.1rem}@media screen and (max-width:45rem){.paragraph-size-5{font-size:.935rem}}.paragraph-size-6{font-size:1.2rem}@media screen and (max-width:45rem){.paragraph-size-6{font-size:1.02rem}}.paragraph-size-7{font-size:1.3rem}@media screen and (max-width:45rem){.paragraph-size-7{font-size:1.105rem}}.paragraph-size-8{font-size:1.4rem}@media screen and (max-width:45rem){.paragraph-size-8{font-size:1.19rem}}.paragraph-size-9{font-size:1.5rem}@media screen and (max-width:45rem){.paragraph-size-9{font-size:1.275rem}}@font-face{font-display:fallback;font-family:Pathway Extreme;font-style:normal;font-weight:100 900;src:url(https://kinsta.com/a-c-e/v1/fonts/pathway-extreme-variable.woff2) format("woff2")}@font-face{font-display:fallback;font-family:Reckless Neue;font-style:normal;font-weight:300;src:url(https://kinsta.com/a-c-e/v1/fonts/reckless-neue-light.woff2) format("woff2")}@font-face{font-display:fallback;font-family:Reckless Neue;font-style:normal;font-weight:400;src:url(https://kinsta.com/a-c-e/v1/fonts/reckless-neue-regular.woff2) format("woff2")}:host,:root{--ace-color-dark:#090707;--ace-color-dark-strong:#1c1819;--ace-color-dark-medium:#363132;--ace-color-dark-weak:#4c4243;--ace-color-dark-text-strong:#0e0d0e;--ace-color-dark-text-medium:#252122;--ace-color-dark-text-weak:#453d3e;--ace-color-dark-border-strong:#7d6665;--ace-color-white:#fff;--ace-color-light:#f4ece8;--ace-color-light-strong:#f2e9e3;--ace-color-light-medium:#dac6bd;--ace-color-light-weak:#c4aba4;--ace-color-text-light-strong:#f9f5f3;--ace-color-text-light-medium:#eaddd5;--ace-color-text-light-medium-2:#f5ede9;--ace-color-text-light-weak:#cab2aa;--ace-color-text-light-weak-2:#ad928c;--ace-color-light-border-strong:#947976;--ace-color-brand-app:#301b1b;--ace-color-brand-wordpress:#1d1d38;--ace-color-brand-database:#152816;--ace-color-brand-static:#291f10;--ace-color-highlight-light:#ffa06c;--ace-color-highlight-dark:#ff955e;--ace-color-link-light:#ff5718;--ace-color-link-dark:#ff6728;--ace-size-4:0.25rem;--ace-size-8:0.5rem;--ace-size-12:0.75rem;--ace-size-14:0.875rem;--ace-size-16:1rem;--ace-size-20:1.25rem;--ace-size-24:1.5rem;--ace-size-32:2rem;--ace-size-40:2.5rem;--ace-size-48:3rem;--ace-size-56:3.5rem;--ace-radius-s:0.25rem;--ace-radius-m:0.375rem}</style><div><div class="bg-dark article-normal rounded background-image" style="margin-block: 3rem; --ace-background-image: url(&#39;/a-c-e/v1/media/vkmS4CuqeTtPnV0qQXsdMby4Unem85dwscpiqJZI.png&#39;); background-position: 40% 50%;"><div class="flex flex-centered"><div class="container container-centered block-0" style="max-width: 35rem;"><h3 class="title font-size-9">Save big with Kinsta</h3><p class="text paragraph-size-3"><span>Get $300 in integrations, including CDN and DDoS protection.</span></p><div class="button-group"><a href="https://kinsta.com/wordpress-hosting/" class="button button-secondary button-sm"><span>Start FREE month</span></a></div></div></div></div></div></template></div></aside><h2 id="exploring-the-github-interface" class="has-anchor-hash">Exploring The GitHub Interface<a class="anchor-hash" href="https://kinsta.com/blog/what-is-github/#exploring-the-github-interface" tabindex="-1" aria-hidden="true"><svg class="icon icon--link" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#link"></use></svg></a></h2>
+<p>To give you a basic understanding of what the GitHub interface looks like, here’s the WordPress source code <a href="https://github.com/WordPress/WordPress" target="_blank" rel="noopener noreferrer">hosted at a GitHub repository</a>:</p>
+<figure id="attachment_23515" aria-describedby="caption-attachment-23515" style="width: 1027px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-23515" src="./index_files/what-is-github-1.png" alt="The WordPress code at GitHub" width="1027" height="647" srcset="https://kinsta.com/wp-content/uploads/2018/04/what-is-github-1.png 1027w, https://kinsta.com/wp-content/uploads/2018/04/what-is-github-1-300x189.png 300w, https://kinsta.com/wp-content/uploads/2018/04/what-is-github-1-1024x645.png 1024w, https://kinsta.com/wp-content/uploads/2018/04/what-is-github-1-768x484.png 768w" sizes="auto, (max-width: 1027px) 100vw, 1027px"><figcaption id="caption-attachment-23515" class="wp-caption-text">The WordPress code at GitHub</figcaption></figure>
+<p>From here, you can view the various branches that are being worked on, as well as when someone made a <strong>commit</strong> (<em>this is kind of like “saving” a file</em>). Depending on how a repository is set up, you also might be able to create your own <strong>branch </strong>and make your own <strong>commits</strong> there.</p>
+<p>And once you made some changes, you could submit that code back to a branch by making a <strong>pull request</strong>. A pull request is basically asking the person in charge of the branch to include your code. And it also helps that person see exactly what you’ve changed in the code.</p>
+<p>If you wanted to edit some or all of the WordPress source code on your own account on a more permanent basis, you could also <strong>fork</strong> it by clicking the <strong>Fork</strong> button (a fork is similar in concept to a <strong>branch</strong>, but a fork is more permanent):</p>
+<figure id="attachment_23516" aria-describedby="caption-attachment-23516" style="width: 883px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="size-full wp-image-23516" src="./index_files/what-is-github-2.png" alt="An example of forking code" width="883" height="454" srcset="https://kinsta.com/wp-content/uploads/2018/04/what-is-github-2.png 883w, https://kinsta.com/wp-content/uploads/2018/04/what-is-github-2-300x154.png 300w, https://kinsta.com/wp-content/uploads/2018/04/what-is-github-2-768x395.png 768w" sizes="auto, (max-width: 883px) 100vw, 883px"><figcaption id="caption-attachment-23516" class="wp-caption-text">An example of forking code</figcaption></figure>
+<p>WordPress itself was <a href="https://kinsta.com/learn/wordpress-history/">originally a fork of b2/cafelog</a>. If you want a bit more information on how you can use GitHub, <a href="https://guides.github.com/activities/hello-world/" target="_blank" rel="noopener noreferrer">GitHub’s Hello World guide</a> offers a beginner-friendly tutorial for getting started.</p>
+<h2 id="how-to-use-git-and-github-at-kinsta" class="has-anchor-hash">How To Use Git And GitHub At Kinsta<a class="anchor-hash" href="https://kinsta.com/blog/what-is-github/#how-to-use-git-and-github-at-kinsta" tabindex="-1" aria-hidden="true"><svg class="icon icon--link" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#link"></use></svg></a></h2>
+<p>Kinsta offers a Git client so that you can <a href="https://kinsta.com/docs/wordpress-hosting/connect-to-ssh/">use SSH</a> to pull down your own Git repository from GitHub (<em>or other similar services</em>).</p>
+<p>If you’re interested in using Git or GitHub at Kinsta, please <a href="https://kinsta.com/docs/wordpress-hosting/site-management/git/">read this help article for full instructions</a>.</p>
+<h2 id="other-ways-to-use-git-and-github-with-wordpress" class="has-anchor-hash">Other Ways To Use Git And GitHub With WordPress<a class="anchor-hash" href="https://kinsta.com/blog/what-is-github/#other-ways-to-use-git-and-github-with-wordpress" tabindex="-1" aria-hidden="true"><svg class="icon icon--link" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#link"></use></svg></a></h2>
+<p>Many WordPress theme and plugin developers host their projects’ source code at GitHub. For example, you can view the <a href="https://github.com/elementor/elementor" target="_blank" rel="noopener noreferrer">Elementor page builder code</a>, the <a href="https://github.com/Codeinwp/zerif-lite" target="_blank" rel="noopener noreferrer">Zerif Lite theme source code</a>, and lots more.</p>
+<p>But there are also WordPress plugins that help you use Git with WordPress more directly.</p>
+<p>For example, <a href="https://versionpress.com/" target="_blank" rel="noopener noreferrer">VersionPress</a> aims to bring the power of Git to regular WordPress actions, like updating a post or installing a plugin. VersionPress adds version control for both your <a href="https://kinsta.com/blog/wordpress-database/">WordPress database</a> and files.</p>
+<figure id="attachment_23532" aria-describedby="caption-attachment-23532" style="width: 818px" class="wp-caption aligncenter"><img loading="lazy" decoding="async" class="wp-image-23532 size-full" title="VersionPress" src="./index_files/versionpress.png" alt="VersionPress" width="818" height="508" srcset="https://kinsta.com/wp-content/uploads/2018/04/versionpress.png 818w, https://kinsta.com/wp-content/uploads/2018/04/versionpress-300x186.png 300w, https://kinsta.com/wp-content/uploads/2018/04/versionpress-768x477.png 768w" sizes="auto, (max-width: 818px) 100vw, 818px"><figcaption id="caption-attachment-23532" class="wp-caption-text">VersionPress</figcaption></figure>
+<p><a href="https://wppusher.com/" target="_blank" rel="noopener noreferrer">WP Pusher</a> is another Git-based plugin that lets you deploy themes and plugins directly from GitHub to your WordPress site.</p>
+<h2 id="how-to-get-started-with-github" class="has-anchor-hash">How To Get Started With GitHub<a class="anchor-hash" href="https://kinsta.com/blog/what-is-github/#how-to-get-started-with-github" tabindex="-1" aria-hidden="true"><svg class="icon icon--link" aria-hidden="true" focusable="false" viewBox="0 0 32 32"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#link"></use></svg></a></h2>
+<p>To get started with GitHub:</p>
+<ul>
+<li><a href="https://github.com/join" target="_blank" rel="noopener noreferrer">Sign up</a> for a free GitHub account</li>
+<li>Follow the <a href="https://docs.github.com/en/get-started/quickstart/hello-world" target="_blank" rel="noopener noreferrer">GitHub Hello World guide</a> to understand the most popular actions you’ll likely want to take</li>
+<li>Read: <a href="https://kinsta.com/blog/wordpress-version-control/">WordPress Version Control (What It Is and Best Solutions)</a></li>
+<li>Read: <a href="https://kinsta.com/blog/git-vs-github/">Git vs Github: What’s the Difference and How to Get Started with Both&nbsp;</a></li>
+</ul>
+<aside class="user-content mt--40">
+<hr class="mini-divider">
+<p>Power your site with Kinsta’s Managed WordPress hosting, crafted for speed, security, and simplicity. With Kinsta, you get:</p>
+<ul>
+<li>Effortless control in the MyKinsta dashboard</li>
+<li>Unlimited free migrations, handled by our expert migrations team</li>
+<li>24/7/365 support from WordPress experts</li>
+<li>Google Cloud’s premium infrastructure</li>
+<li>Enterprise-grade security through Cloudflare integration</li>
+<li>Global reach with 37 data centers</li>
+</ul>
+<p>Enjoy your <a data-track-ga-category="single-post" data-track-ga-label="bottom-cta" href="https://kinsta.com/pricing/">first month free</a>!</p>
+</aside><link rel="stylesheet" href="./index_files/author-info.css">
+<div class="author-info">
+    <link rel="stylesheet" href="./index_files/person.css"><div class="person js-disable-anchor-hashes person--with-description">
+                    <div class="person__avatar">
+            <img aria-hidden="true" src="./index_files/0e17001f3bb37dbbe54fceef9bb547fa.jpeg" width="150" height="150" loading="lazy">
+        </div>
+        <div class="person__details">
+        <span class="person__name">Jeremy Holcombe</span>
+                    <span class="person__job"><a href="https://kinsta.com/" target="_blank" rel="noopener noreferrer" class="person__company">Kinsta</a></span>
+                            <p class="person__description">Senior Editor at Kinsta, WordPress Web Developer, and Content Writer. Outside of all things WordPress, I enjoy the beach, golf, and movies. I also have tall people problems.</p>
+                            <ul class="person__links">
+                                                        <li>
+                                                    <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/jeremyholcombe/">
+                                <span class="screen-reader-text">LinkedIn</span>
+                                <svg class="icon icon--linkedin" aria-hidden="true" focusable="false"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#linkedin"></use></svg>                            </a>
+                                            </li>
+                            </ul>
+            </div>
+</div>
+</div>
+            </div>
+        </div>
+
+        <div class="article-dual-sidebar__after">
+            <div class="sidebar" style="--sidebar-padding:20%;"><div class="sidebar-section sidebar-section--grow">
+<aside class="sidebar-cta" data-nosnippet="">
+    <div class="sidebar-cta__inner">
+        <aside id="MTk1NDc5" data-i="WFJHS25Xa211ZEw=" data--3="T3dJQVRjN2FoRmxxa3pqVw==" data-r3koi="InNpZGViYXIi|ImVuX1VTIg==" data-ogru="VVNKSFR5Y2VvZEQ=" data-7j="cEtOSjBrVzQzWXNxdFpFNTdCTWU=" data-gwn="eWRYWnF1QThXWQ==" data-ocjmseg="YVZmdlo5ZUlRMw==" data-e="TFN3cGQxT1BRNXMuNE1GVmpUdjI=" data-p="Szd0V1FGRWJq" class="WzIyMDEzLDIxOTY0XQ==" data-.yv="Slh1akFWcm5tM3hZRHp5MlJoQg=="><div style="all: initial;"><template shadowrootmode="closed"><style>.tag{align-items:center;border:1px solid;border-radius:.25rem;display:inline-flex;font-size:.875rem;font-style:normal;font-weight:600;gap:.25rem;line-height:175%;padding:.25rem .75rem}.tag.tag-neutral{background:#f5ede9;border-color:#7d66654d;color:#4c4243}.tag.tag-neutral-dark{background:#181516;border-color:#ad928c4d;color:#c4aba4}.tag.tag-red{background:#fee9e5;border-color:#d900064d;color:#8d0611}.tag.tag-red-dark{background:#2d0b11;border-color:#d900064d;color:#ff5449}.tag.tag-green{background:#c1feba;border-color:#077c354d;color:#0b4e2b}.tag.tag-green-dark{background:#091a11;border-color:#0793394d;color:#01cc39}.tag.tag-yellow{background:#feee95;border-color:#ae51004d;color:#723108}.tag.tag-yellow-dark{background:#24110a;border-color:#c765004d;color:#fe9800}.tag.tag-orange{background:#feeadb;border-color:#cc2e004d;color:#a92200}.tag.tag-orange-dark{background:#2a0e0b;border-color:#ee3c004d;color:#ff6728}.tag.tag-small{padding:.125rem .5rem}.tag.tag-absolute{left:40px;margin-bottom:0;position:absolute;top:20px}.tag.tag-relative{left:0;margin-bottom:20px;position:relative;top:0}@media screen and (max-width:45rem){.tag.tag-absolute{left:0;margin-bottom:20px;position:relative;top:0}}.button{align-items:center;border:1px solid;border-radius:.375rem;border-radius:var(--ace-radius-m);cursor:pointer;display:inline-flex;font-family:Pathway Extreme,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif;font-size:1rem;font-size:var(--ace-size-16);font-weight:500;height:-moz-fit-content;height:fit-content;line-height:1.5;max-width:100%;padding:.75rem 1.5rem;padding:var(--ace-size-12) var(--ace-size-24);text-align:center;-webkit-text-decoration:none;text-decoration:none;text-transform:none;transition-duration:.1s;transition-property:background,color,border-color;white-space:normal;width:-moz-fit-content;width:fit-content;word-break:break-word}.button:focus,.button:focus-visible{outline:4px solid #d900064d;outline-offset:0}.button.button-primary{background:#1c1819;background:var(--ace-color-dark-strong);border-color:#1c1819;border-color:var(--ace-color-dark-strong);color:#f2e9e3;color:var(--ace-color-light-strong)}.button.button-primary:hover{color:#dac6bd;color:var(--ace-color-light-medium)}.button.button-primary:focus,.button.button-primary:focus-visible,.button.button-primary:hover{background:#363132;background:var(--ace-color-dark-medium);border-color:#363132;border-color:var(--ace-color-dark-medium)}.button.button-primary:active{background:#4c4243;background:var(--ace-color-dark-weak);border-color:#4c4243;border-color:var(--ace-color-dark-weak)}.button.button-primary-outline{background:#0000;border-color:#363132;border-color:var(--ace-color-dark-medium);color:#1c1819;color:var(--ace-color-dark-strong)}.button.button-primary-outline:hover{border-color:#1c1819;border-color:var(--ace-color-dark-strong);color:#363132;color:var(--ace-color-dark-medium)}.button.button-primary-outline:focus,.button.button-primary-outline:focus-visible{background:#fff;background:var(--ace-color-white);color:#363132;color:var(--ace-color-dark-medium)}.button.button-primary-outline:active{border-color:#4c4243;border-color:var(--ace-color-dark-weak);color:#4c4243;color:var(--ace-color-dark-weak)}.button.button-primary-plain{background:#0000;border-color:#0000;color:#1c1819;color:var(--ace-color-dark-strong)}.button.button-primary-plain:hover{color:#4c4243;color:var(--ace-color-dark-weak)}.button.button-primary-plain:focus,.button.button-primary-plain:focus-visible{background:#f5ede9;background:var(--ace-color-text-light-medium-2);color:#363132;color:var(--ace-color-dark-medium)}.button.button-primary-plain:active{background:#eaddd5;background:var(--ace-color-text-light-medium);color:#4c4243;color:var(--ace-color-dark-weak)}.button.button-secondary{background:#f2e9e3;background:var(--ace-color-light-strong);border-color:#0000;color:#0e0d0e;color:var(--ace-color-dark-text-strong)}.button.button-secondary:focus,.button.button-secondary:focus-visible,.button.button-secondary:hover{background:#dac6bd;background:var(--ace-color-light-medium);color:#252122;color:var(--ace-color-dark-text-medium)}.button.button-secondary:active{background:#c4aba4;background:var(--ace-color-light-weak);color:#453d3e;color:var(--ace-color-dark-text-weak)}.button.button-secondary-outline{background:#0000;border-color:#947976;border-color:var(--ace-color-light-border-strong);color:#fff;color:var(--ace-color-white)}.button.button-secondary-outline:hover{border-color:#f2e9e3;border-color:var(--ace-color-light-strong);color:#dac6bd;color:var(--ace-color-light-medium)}.button.button-secondary-outline:focus,.button.button-secondary-outline:focus-visible{background:#fff;background:var(--ace-color-white);color:#dac6bd;color:var(--ace-color-light-medium)}.button.button-secondary-outline:active{border-color:#c4aba4;border-color:var(--ace-color-light-weak);color:#dac6bd;color:var(--ace-color-light-medium)}.button.button-secondary-plain{background:#0000;border-color:#0000;color:#fff;color:var(--ace-color-white)}.button.button-secondary-plain:hover{color:#dac6bd;color:var(--ace-color-light-medium)}.button.button-secondary-plain:focus,.button.button-secondary-plain:focus-visible{background:#252122;background:var(--ace-color-dark-text-medium);color:#dac6bd;color:var(--ace-color-light-medium)}.button.button-secondary-plain:active{background:#453d3e;background:var(--ace-color-dark-text-weak);color:#ad928c;color:var(--ace-color-text-light-weak-2)}.button.button-xs{font-size:.75rem;font-size:var(--ace-size-12);padding:.25rem .75rem;padding:var(--ace-size-4) var(--ace-size-12)}.button.button-sm,.button.button-xs{border-radius:.25rem;border-radius:var(--ace-radius-s)}.button.button-sm{font-size:.875rem;font-size:var(--ace-size-14);padding:.5rem 1rem;padding:var(--ace-size-8) var(--ace-size-16)}.button.button-lg{border-radius:.375rem;border-radius:var(--ace-radius-m);font-size:1.25rem;font-size:var(--ace-size-20);padding:1rem 2rem;padding:var(--ace-size-16) var(--ace-size-32)}.button-group{display:flex;flex-wrap:wrap;gap:10px;justify-content:inherit;width:100%}.bg-white{background-color:#f4ece8;background-color:var(--ace-color-light);color:#090707;color:var(--ace-color-dark)}.bg-dark{background-color:#090707;background-color:var(--ace-color-dark)}.bg-app,.bg-dark{color:#f4ece8;color:var(--ace-color-light)}.bg-app{background-color:#301b1b;background-color:var(--ace-color-brand-app)}.bg-wordpress{background-color:#1d1d38;background-color:var(--ace-color-brand-wordpress)}.bg-database,.bg-wordpress{color:#f4ece8;color:var(--ace-color-light)}.bg-database{background-color:#152816;background-color:var(--ace-color-brand-database)}.bg-static{background-color:#291f10;background-color:var(--ace-color-brand-static);color:#f4ece8;color:var(--ace-color-light)}.text-highlight-cyan{background-color:#ffa06c;background-color:var(--ace-color-highlight-light);color:inherit}.text-highlight-blue-dark{background-color:#ff955e;background-color:var(--ace-color-highlight-dark);color:#f4ece8;color:var(--ace-color-light)}.text-highlight-light{background-color:#ffa06c;background-color:var(--ace-color-highlight-light);color:#363132;color:var(--ace-color-dark-medium)}.text-highlight-dark{background-color:#ff955e;background-color:var(--ace-color-highlight-dark);color:#181516}.container{align-items:flex-start;display:flex;flex-direction:column;height:100%;justify-content:center;max-width:1100px;padding:2.5rem;position:relative}.container.container-centered{align-items:center;text-align:center}.container.row{align-items:center;flex-direction:row;flex-wrap:wrap-reverse;gap:2rem}.container.row.mincontainer{padding:.9rem}.container.row.glass{padding-inline:2rem}.container.row.reverse{flex-direction:row-reverse}.container.row.container-wide{padding-left:3rem;padding-right:0}@media screen and (max-width:45rem){.container.row,.container.row.container-wide{padding-inline:2rem}}.container.glass{backdrop-filter:blur(14px);background:#ffffff1a;border-radius:8px;box-shadow:0 5px 7px #00000040;margin:2rem}@media screen and (max-width:45rem){.container{padding:2rem}}.flex{display:flex;flex-direction:column}.flex.flex-centered{align-items:center}.col-3{flex:0 0 calc(25% - 1rem);justify-content:inherit;max-width:calc(25% - 1rem)}@media screen and (max-width:45rem){.col-3{flex:0 0 100%;max-width:100%}}.col-4{flex:0 0 calc(33.33333% - 1rem);justify-content:inherit;max-width:calc(33.33333% - 1rem)}@media screen and (max-width:45rem){.col-4{flex:0 0 100%;max-width:100%}}.col-5{flex:0 0 calc(41.66667% - 1rem);justify-content:inherit;max-width:calc(41.66667% - 1rem)}@media screen and (max-width:45rem){.col-5{flex:0 0 100%;max-width:100%}}.col-6{flex:0 0 calc(50% - 1rem);justify-content:inherit;max-width:calc(50% - 1rem)}@media screen and (max-width:45rem){.col-6{flex:0 0 100%;max-width:100%}}.col-7{flex:0 0 calc(58.33333% - 1rem);justify-content:inherit;max-width:calc(58.33333% - 1rem)}@media screen and (max-width:45rem){.col-7{flex:0 0 100%;max-width:100%}}.col-8{flex:0 0 calc(66.66667% - 1rem);justify-content:inherit;max-width:calc(66.66667% - 1rem)}@media screen and (max-width:45rem){.col-8{flex:0 0 100%;max-width:100%}}.col-9{flex:0 0 calc(75% - 1rem);justify-content:inherit;max-width:calc(75% - 1rem)}@media screen and (max-width:45rem){.col-9{flex:0 0 100%;max-width:100%}.col-mobile{display:none}}.img{width:100%}.background-image{background-image:var(--ace-background-image);background-position:50%;background-repeat:no-repeat;background-size:cover}.mincontainer .img{border-radius:8px}.block-0{margin-block:0}@media screen and (max-width:45rem){.block-0{margin-block:0}}.block-1{margin-block:1rem}@media screen and (max-width:45rem){.block-1{margin-block:0}}.block-2{margin-block:2rem}@media screen and (max-width:45rem){.block-2{margin-block:0}}.block-3{margin-block:3rem}@media screen and (max-width:45rem){.block-3{margin-block:0}}.block-4{margin-block:4rem}@media screen and (max-width:45rem){.block-4{margin-block:0}}.block-5{margin-block:5rem}@media screen and (max-width:45rem){.block-5{margin-block:0}}.block-6{margin-block:6rem}@media screen and (max-width:45rem){.block-6{margin-block:0}}.block-7{margin-block:7rem}@media screen and (max-width:45rem){.block-7{margin-block:0}}.block-8{margin-block:8rem}@media screen and (max-width:45rem){.block-8{margin-block:0}}.block-9{margin-block:9rem}@media screen and (max-width:45rem){.block-9{margin-block:0}}.block-10{margin-block:10rem}@media screen and (max-width:45rem){.block-10{margin-block:0}}.article-wide{margin-left:-3rem;width:calc(100% + 6rem)}@media screen and (max-width:51rem){.article-wide{margin-left:0;width:100%}}.rounded{border-radius:.5rem}.article-normal{width:100%}h1,h2,h3,h4,h5,h6{font-family:Reckless Neue,Didot,Bodoni MT,"Noto Serif Display",URW Palladio L,P052,Sylfaen,serif;font-weight:300}.container{font-family:Pathway Extreme,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif}a{color:#ff6728;color:var(--ace-color-link-dark)}.bg-white a{color:#ff5718;color:var(--ace-color-link-light)}.title{line-height:1.1;margin:0}.text,.title{color:inherit;word-break:break-word}.text{line-height:1.5;margin-bottom:1.3rem;white-space:pre-line}.wysiwyg,.wysiwyg p{margin-block:0}.text-highlight{border-radius:.25rem;display:inline-block;margin-top:.1rem;padding:.2rem .4rem;-webkit-text-decoration:none;text-decoration:none;white-space:nowrap}.font-size-1{font-size:1rem}@media screen and (max-width:45rem){.font-size-1{font-size:.85rem}}.font-size-2{font-size:1.125rem}@media screen and (max-width:45rem){.font-size-2{font-size:.95625rem}}.font-size-3{font-size:1.25rem}@media screen and (max-width:45rem){.font-size-3{font-size:1.0625rem}}.font-size-4{font-size:1.375rem}@media screen and (max-width:45rem){.font-size-4{font-size:1.16875rem}}.font-size-5{font-size:1.5rem}@media screen and (max-width:45rem){.font-size-5{font-size:1.275rem}}.font-size-6{font-size:1.625rem}@media screen and (max-width:45rem){.font-size-6{font-size:1.38125rem}}.font-size-7{font-size:1.75rem}@media screen and (max-width:45rem){.font-size-7{font-size:1.4875rem}}.font-size-8{font-size:1.875rem}@media screen and (max-width:45rem){.font-size-8{font-size:1.59375rem}}.font-size-9{font-size:2rem}@media screen and (max-width:45rem){.font-size-9{font-size:1.7rem}}.font-size-10{font-size:2.125rem}@media screen and (max-width:45rem){.font-size-10{font-size:1.80625rem}}.font-size-11{font-size:2.25rem}@media screen and (max-width:45rem){.font-size-11{font-size:1.9125rem}}.font-size-12{font-size:2.375rem}@media screen and (max-width:45rem){.font-size-12{font-size:2.01875rem}}.font-size-13{font-size:2.5rem}@media screen and (max-width:45rem){.font-size-13{font-size:2.125rem}}.font-size-14{font-size:2.625rem}@media screen and (max-width:45rem){.font-size-14{font-size:2.23125rem}}.font-size-15{font-size:2.75rem}@media screen and (max-width:45rem){.font-size-15{font-size:2.3375rem}}.font-size-16{font-size:2.875rem}@media screen and (max-width:45rem){.font-size-16{font-size:2.44375rem}}.font-size-17{font-size:3rem}@media screen and (max-width:45rem){.font-size-17{font-size:2.55rem}}.font-size-18{font-size:3.125rem}@media screen and (max-width:45rem){.font-size-18{font-size:2.65625rem}}.font-size-19{font-size:3.25rem}@media screen and (max-width:45rem){.font-size-19{font-size:2.7625rem}}.font-size-20{font-size:3.375rem}@media screen and (max-width:45rem){.font-size-20{font-size:2.86875rem}}.font-size-21{font-size:3.5rem}@media screen and (max-width:45rem){.font-size-21{font-size:2.975rem}}.font-size-22{font-size:3.625rem}@media screen and (max-width:45rem){.font-size-22{font-size:3.08125rem}}.font-size-23{font-size:3.75rem}@media screen and (max-width:45rem){.font-size-23{font-size:3.1875rem}}.font-size-24{font-size:3.875rem}@media screen and (max-width:45rem){.font-size-24{font-size:3.29375rem}}.font-size-25{font-size:4rem}@media screen and (max-width:45rem){.font-size-25{font-size:3.4rem}}.font-size-26{font-size:4.125rem}@media screen and (max-width:45rem){.font-size-26{font-size:3.50625rem}}.font-size-27{font-size:4.25rem}@media screen and (max-width:45rem){.font-size-27{font-size:3.6125rem}}.font-size-28{font-size:4.375rem}@media screen and (max-width:45rem){.font-size-28{font-size:3.71875rem}}.font-size-29{font-size:4.5rem}@media screen and (max-width:45rem){.font-size-29{font-size:3.825rem}}.font-size-30{font-size:4.625rem}@media screen and (max-width:45rem){.font-size-30{font-size:3.93125rem}}.font-size-31{font-size:4.75rem}@media screen and (max-width:45rem){.font-size-31{font-size:4.0375rem}}.font-size-32{font-size:4.875rem}@media screen and (max-width:45rem){.font-size-32{font-size:4.14375rem}}.font-size-33{font-size:5rem}@media screen and (max-width:45rem){.font-size-33{font-size:4.25rem}}.font-size-34{font-size:5.125rem}@media screen and (max-width:45rem){.font-size-34{font-size:4.35625rem}}.font-size-35{font-size:5.25rem}@media screen and (max-width:45rem){.font-size-35{font-size:4.4625rem}}.font-size-36{font-size:5.375rem}@media screen and (max-width:45rem){.font-size-36{font-size:4.56875rem}}.font-size-37{font-size:5.5rem}@media screen and (max-width:45rem){.font-size-37{font-size:4.675rem}}.font-size-38{font-size:5.625rem}@media screen and (max-width:45rem){.font-size-38{font-size:4.78125rem}}.font-size-39{font-size:5.75rem}@media screen and (max-width:45rem){.font-size-39{font-size:4.8875rem}}.font-size-40{font-size:5.875rem}@media screen and (max-width:45rem){.font-size-40{font-size:4.99375rem}}.font-size-41{font-size:6rem}@media screen and (max-width:45rem){.font-size-41{font-size:5.1rem}}.font-size-42{font-size:6.125rem}@media screen and (max-width:45rem){.font-size-42{font-size:5.20625rem}}.font-size-43{font-size:6.25rem}@media screen and (max-width:45rem){.font-size-43{font-size:5.3125rem}}.font-size-44{font-size:6.375rem}@media screen and (max-width:45rem){.font-size-44{font-size:5.41875rem}}.font-size-45{font-size:6.5rem}@media screen and (max-width:45rem){.font-size-45{font-size:5.525rem}}.font-size-46{font-size:6.625rem}@media screen and (max-width:45rem){.font-size-46{font-size:5.63125rem}}.font-size-47{font-size:6.75rem}@media screen and (max-width:45rem){.font-size-47{font-size:5.7375rem}}.font-size-48{font-size:6.875rem}@media screen and (max-width:45rem){.font-size-48{font-size:5.84375rem}}.font-size-49{font-size:7rem}@media screen and (max-width:45rem){.font-size-49{font-size:5.95rem}}.font-size-50{font-size:7.125rem}@media screen and (max-width:45rem){.font-size-50{font-size:6.05625rem}}.font-size-51{font-size:7.25rem}@media screen and (max-width:45rem){.font-size-51{font-size:6.1625rem}}.paragraph-size-1{font-size:.7rem}@media screen and (max-width:45rem){.paragraph-size-1{font-size:.595rem}}.paragraph-size-2{font-size:.8rem}@media screen and (max-width:45rem){.paragraph-size-2{font-size:.68rem}}.paragraph-size-3{font-size:.9rem}@media screen and (max-width:45rem){.paragraph-size-3{font-size:.765rem}}.paragraph-size-4{font-size:1rem}@media screen and (max-width:45rem){.paragraph-size-4{font-size:.85rem}}.paragraph-size-5{font-size:1.1rem}@media screen and (max-width:45rem){.paragraph-size-5{font-size:.935rem}}.paragraph-size-6{font-size:1.2rem}@media screen and (max-width:45rem){.paragraph-size-6{font-size:1.02rem}}.paragraph-size-7{font-size:1.3rem}@media screen and (max-width:45rem){.paragraph-size-7{font-size:1.105rem}}.paragraph-size-8{font-size:1.4rem}@media screen and (max-width:45rem){.paragraph-size-8{font-size:1.19rem}}.paragraph-size-9{font-size:1.5rem}@media screen and (max-width:45rem){.paragraph-size-9{font-size:1.275rem}}@font-face{font-display:fallback;font-family:Pathway Extreme;font-style:normal;font-weight:100 900;src:url(https://kinsta.com/a-c-e/v1/fonts/pathway-extreme-variable.woff2) format("woff2")}@font-face{font-display:fallback;font-family:Reckless Neue;font-style:normal;font-weight:300;src:url(https://kinsta.com/a-c-e/v1/fonts/reckless-neue-light.woff2) format("woff2")}@font-face{font-display:fallback;font-family:Reckless Neue;font-style:normal;font-weight:400;src:url(https://kinsta.com/a-c-e/v1/fonts/reckless-neue-regular.woff2) format("woff2")}:host,:root{--ace-color-dark:#090707;--ace-color-dark-strong:#1c1819;--ace-color-dark-medium:#363132;--ace-color-dark-weak:#4c4243;--ace-color-dark-text-strong:#0e0d0e;--ace-color-dark-text-medium:#252122;--ace-color-dark-text-weak:#453d3e;--ace-color-dark-border-strong:#7d6665;--ace-color-white:#fff;--ace-color-light:#f4ece8;--ace-color-light-strong:#f2e9e3;--ace-color-light-medium:#dac6bd;--ace-color-light-weak:#c4aba4;--ace-color-text-light-strong:#f9f5f3;--ace-color-text-light-medium:#eaddd5;--ace-color-text-light-medium-2:#f5ede9;--ace-color-text-light-weak:#cab2aa;--ace-color-text-light-weak-2:#ad928c;--ace-color-light-border-strong:#947976;--ace-color-brand-app:#301b1b;--ace-color-brand-wordpress:#1d1d38;--ace-color-brand-database:#152816;--ace-color-brand-static:#291f10;--ace-color-highlight-light:#ffa06c;--ace-color-highlight-dark:#ff955e;--ace-color-link-light:#ff5718;--ace-color-link-dark:#ff6728;--ace-size-4:0.25rem;--ace-size-8:0.5rem;--ace-size-12:0.75rem;--ace-size-14:0.875rem;--ace-size-16:1rem;--ace-size-20:1.25rem;--ace-size-24:1.5rem;--ace-size-32:2rem;--ace-size-40:2.5rem;--ace-size-48:3rem;--ace-size-56:3.5rem;--ace-radius-s:0.25rem;--ace-radius-m:0.375rem}</style><div><div class="bg-dark article-normal rounded background-image" style="--ace-background-image: url(&#39;/a-c-e/v1/media/FvVOncFENHzbpwdWqvI0hekofoTM1SzEmSzmjpk6.png&#39;); background-position: 50% 53%;"><div class="flex"><div class="container block-0" style="max-width: 120rem;"><h3 class="title font-size-6">1 month FREE WordPress hosting</h3><p class="text paragraph-size-3"><span>Sign up today and we'll migrate your sites for free!</span></p><div class="button-group" style="justify-content: flex-start;"><a href="https://kinsta.com/pricing/" class="button button-secondary button-sm"><span>Claim offer</span></a></div></div></div></div></div></template></div></aside>    </div>
+</aside>
+</div></div>        </div>
+    </div>
+</article>
+<link rel="stylesheet" href="./index_files/related.css"><div class="related-posts container related-posts--with-topics">
+    <h2 class="related-posts__title">
+        Related Articles and Topics    </h2>
+
+    <div class="related-posts__inner">
+        <div class="posts-grid posts-grid--3-cols related-posts__list">
+<div class="post-preview post-135490 page type-page status-publish has-post-thumbnail hentry wl_entity_type-article wl_entity_type-service">
+    <a class="post-preview__thumbnail" aria-hidden="true" tabindex="-1" href="https://kinsta.com/wordpress-hosting/">
+                        <img width="800" height="400" src="./index_files/kinsta-wordpress-hosting-en-800x400.jpg" class="attachment-kinsta-thumbnail size-kinsta-thumbnail wp-post-image" alt="" aria-hidden="true" tabindex="-1" decoding="async" loading="lazy">            </a>
+
+    <div class="post-preview__content">
+        
+<div class="post-preview__title-excerpt">
+    <h2 class="post-preview__title">
+                <a href="https://kinsta.com/wordpress-hosting/" class="post-preview__link">
+            Powerful Managed Hosting for WordPress        </a>
+    </h2>
+
+            <div class="post-preview__excerpt">
+            200% faster WordPress sites. Global data centres. Free SSL &amp; DDoS protection. 24/7/365 expert support. Switch to Kinsta and get your first month free!        </div>
+    </div>
+<dl class="post-preview__meta">
+            <dt><span class="screen-reader-text">Reading time</span></dt>
+        <dd>8 min read</dd>
+            <dt><span class="screen-reader-text">Updated date</span></dt>
+        <dd>November 3, 2025</dd>
+            <dt><span class="screen-reader-text">Post type</span></dt>
+        <dd>Page</dd>
+            <dt><span class="screen-reader-text">Content type</span></dt>
+        <dd>Video</dd>
+    </dl>
+    </div>
+</div>
+
+<div class="post-preview post-65971 post type-post status-publish format-standard has-post-thumbnail hentry tag-git tag-version-control topic-cloud-hosting topic-git topic-online-marketing-tips wl_entity_type-article">
+    <a class="post-preview__thumbnail" aria-hidden="true" tabindex="-1" href="https://kinsta.com/blog/git-vs-github/">
+                        <img width="360" height="180" src="./index_files/git-vs-github-360x180.png" class="attachment-kinsta-thumbnail size-kinsta-thumbnail wp-post-image" alt="" aria-hidden="true" tabindex="-1" decoding="async" loading="lazy" srcset="https://kinsta.com/wp-content/uploads/2020/01/git-vs-github-360x180.png 360w, https://kinsta.com/wp-content/uploads/2020/01/git-vs-github-300x150.png 300w, https://kinsta.com/wp-content/uploads/2020/01/git-vs-github-1024x512.png 1024w, https://kinsta.com/wp-content/uploads/2020/01/git-vs-github-768x384.png 768w, https://kinsta.com/wp-content/uploads/2020/01/git-vs-github.png 1460w" sizes="auto, (max-width: 360px) 100vw, 360px">            </a>
+
+    <div class="post-preview__content">
+        
+<div class="post-preview__title-excerpt">
+    <h2 class="post-preview__title">
+                <a href="https://kinsta.com/blog/git-vs-github/" class="post-preview__link">
+            Git vs GitHub: What’s the Difference and How to Get Started with Both        </a>
+    </h2>
+
+            <div class="post-preview__excerpt">
+            Is git the same thing as GitHub? Do you need both for developing? Check out this guide on key differences between git vs GitHub and learn how to ge…        </div>
+    </div>
+<dl class="post-preview__meta">
+            <dt><span class="screen-reader-text">Reading time</span></dt>
+        <dd>10 min read</dd>
+            <dt><span class="screen-reader-text">Updated date</span></dt>
+        <dd>October 1, 2025</dd>
+            <dt><span class="screen-reader-text">Post type</span></dt>
+        <dd>Blog</dd>
+            <dt><span class="screen-reader-text">Topic</span></dt>
+        <dd>Cloud Hosting</dd>
+            <dt><span class="screen-reader-text">Topic</span></dt>
+        <dd>Git</dd>
+            <dt><span class="screen-reader-text">Topic</span></dt>
+        <dd>Online Marketing Tips</dd>
+    </dl>
+    </div>
+</div>
+</div>
+                    <div class="related-posts__topics">
+                <link rel="stylesheet" href="./index_files/tag-cloud.css"><ul class="kinsta-tag-cloud">
+            <li>
+            <a href="https://kinsta.com/digital-marketing/" class="kinsta-tag-cloud-link">
+                Digital Marketing                            </a>
+        </li>
+            <li>
+            <a href="https://kinsta.com/website-security/" class="kinsta-tag-cloud-link">
+                Website Security                            </a>
+        </li>
+            <li>
+            <a href="https://kinsta.com/seo/" class="kinsta-tag-cloud-link">
+                SEO                            </a>
+        </li>
+            <li>
+            <a href="https://kinsta.com/local-development/" class="kinsta-tag-cloud-link">
+                Local Development                            </a>
+        </li>
+            <li>
+            <a href="https://kinsta.com/database/" class="kinsta-tag-cloud-link">
+                Database                            </a>
+        </li>
+            <li>
+            <a href="https://kinsta.com/javascript/" class="kinsta-tag-cloud-link">
+                JavaScript                            </a>
+        </li>
+    </ul>
+            </div>
+            </div>
+</div>
+<aside data-nb-e6g5="UFFBWEcydC1oSTg=" data-x="a3ZBQmNKWUlLem9S" data--bapr="YXBWODdod2ZHLTN1RQ==" data-ueb="NjRxWkhQVExfdm4z" data-6u5zy0e="Y3l6WVJ1LXAuSA==" data-7="LnV5bVFCSHNXTWJlZjBrek43VWo=" id="MTk1NDc5" data-noxyhwm="SzM3WVVybkdrMXh1SFBwalFtTQ==" data-r3koi="ImJvdHRvbSI=|ImVuX1VTIg==" data-6kja="TzdTTDNBR1g=" data--zuqol="a1J0YnN1NEZ3RHk2RUFHbnJRT2Nf" data-7u="RjU2dzF4a2N1Z1BTVnY=" data-jdb="cXViOFA2Lm8tTFlX" class="WzIyMDEzLDIxOTY0XQ=="><div style="all: initial;"><template shadowrootmode="closed"><style>.tag{align-items:center;border:1px solid;border-radius:.25rem;display:inline-flex;font-size:.875rem;font-style:normal;font-weight:600;gap:.25rem;line-height:175%;padding:.25rem .75rem}.tag.tag-neutral{background:#f5ede9;border-color:#7d66654d;color:#4c4243}.tag.tag-neutral-dark{background:#181516;border-color:#ad928c4d;color:#c4aba4}.tag.tag-red{background:#fee9e5;border-color:#d900064d;color:#8d0611}.tag.tag-red-dark{background:#2d0b11;border-color:#d900064d;color:#ff5449}.tag.tag-green{background:#c1feba;border-color:#077c354d;color:#0b4e2b}.tag.tag-green-dark{background:#091a11;border-color:#0793394d;color:#01cc39}.tag.tag-yellow{background:#feee95;border-color:#ae51004d;color:#723108}.tag.tag-yellow-dark{background:#24110a;border-color:#c765004d;color:#fe9800}.tag.tag-orange{background:#feeadb;border-color:#cc2e004d;color:#a92200}.tag.tag-orange-dark{background:#2a0e0b;border-color:#ee3c004d;color:#ff6728}.tag.tag-small{padding:.125rem .5rem}.tag.tag-absolute{left:40px;margin-bottom:0;position:absolute;top:20px}.tag.tag-relative{left:0;margin-bottom:20px;position:relative;top:0}@media screen and (max-width:45rem){.tag.tag-absolute{left:0;margin-bottom:20px;position:relative;top:0}}.button{align-items:center;border:1px solid;border-radius:.375rem;border-radius:var(--ace-radius-m);cursor:pointer;display:inline-flex;font-family:Pathway Extreme,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif;font-size:1rem;font-size:var(--ace-size-16);font-weight:500;height:-moz-fit-content;height:fit-content;line-height:1.5;max-width:100%;padding:.75rem 1.5rem;padding:var(--ace-size-12) var(--ace-size-24);text-align:center;-webkit-text-decoration:none;text-decoration:none;text-transform:none;transition-duration:.1s;transition-property:background,color,border-color;white-space:normal;width:-moz-fit-content;width:fit-content;word-break:break-word}.button:focus,.button:focus-visible{outline:4px solid #d900064d;outline-offset:0}.button.button-primary{background:#1c1819;background:var(--ace-color-dark-strong);border-color:#1c1819;border-color:var(--ace-color-dark-strong);color:#f2e9e3;color:var(--ace-color-light-strong)}.button.button-primary:hover{color:#dac6bd;color:var(--ace-color-light-medium)}.button.button-primary:focus,.button.button-primary:focus-visible,.button.button-primary:hover{background:#363132;background:var(--ace-color-dark-medium);border-color:#363132;border-color:var(--ace-color-dark-medium)}.button.button-primary:active{background:#4c4243;background:var(--ace-color-dark-weak);border-color:#4c4243;border-color:var(--ace-color-dark-weak)}.button.button-primary-outline{background:#0000;border-color:#363132;border-color:var(--ace-color-dark-medium);color:#1c1819;color:var(--ace-color-dark-strong)}.button.button-primary-outline:hover{border-color:#1c1819;border-color:var(--ace-color-dark-strong);color:#363132;color:var(--ace-color-dark-medium)}.button.button-primary-outline:focus,.button.button-primary-outline:focus-visible{background:#fff;background:var(--ace-color-white);color:#363132;color:var(--ace-color-dark-medium)}.button.button-primary-outline:active{border-color:#4c4243;border-color:var(--ace-color-dark-weak);color:#4c4243;color:var(--ace-color-dark-weak)}.button.button-primary-plain{background:#0000;border-color:#0000;color:#1c1819;color:var(--ace-color-dark-strong)}.button.button-primary-plain:hover{color:#4c4243;color:var(--ace-color-dark-weak)}.button.button-primary-plain:focus,.button.button-primary-plain:focus-visible{background:#f5ede9;background:var(--ace-color-text-light-medium-2);color:#363132;color:var(--ace-color-dark-medium)}.button.button-primary-plain:active{background:#eaddd5;background:var(--ace-color-text-light-medium);color:#4c4243;color:var(--ace-color-dark-weak)}.button.button-secondary{background:#f2e9e3;background:var(--ace-color-light-strong);border-color:#0000;color:#0e0d0e;color:var(--ace-color-dark-text-strong)}.button.button-secondary:focus,.button.button-secondary:focus-visible,.button.button-secondary:hover{background:#dac6bd;background:var(--ace-color-light-medium);color:#252122;color:var(--ace-color-dark-text-medium)}.button.button-secondary:active{background:#c4aba4;background:var(--ace-color-light-weak);color:#453d3e;color:var(--ace-color-dark-text-weak)}.button.button-secondary-outline{background:#0000;border-color:#947976;border-color:var(--ace-color-light-border-strong);color:#fff;color:var(--ace-color-white)}.button.button-secondary-outline:hover{border-color:#f2e9e3;border-color:var(--ace-color-light-strong);color:#dac6bd;color:var(--ace-color-light-medium)}.button.button-secondary-outline:focus,.button.button-secondary-outline:focus-visible{background:#fff;background:var(--ace-color-white);color:#dac6bd;color:var(--ace-color-light-medium)}.button.button-secondary-outline:active{border-color:#c4aba4;border-color:var(--ace-color-light-weak);color:#dac6bd;color:var(--ace-color-light-medium)}.button.button-secondary-plain{background:#0000;border-color:#0000;color:#fff;color:var(--ace-color-white)}.button.button-secondary-plain:hover{color:#dac6bd;color:var(--ace-color-light-medium)}.button.button-secondary-plain:focus,.button.button-secondary-plain:focus-visible{background:#252122;background:var(--ace-color-dark-text-medium);color:#dac6bd;color:var(--ace-color-light-medium)}.button.button-secondary-plain:active{background:#453d3e;background:var(--ace-color-dark-text-weak);color:#ad928c;color:var(--ace-color-text-light-weak-2)}.button.button-xs{font-size:.75rem;font-size:var(--ace-size-12);padding:.25rem .75rem;padding:var(--ace-size-4) var(--ace-size-12)}.button.button-sm,.button.button-xs{border-radius:.25rem;border-radius:var(--ace-radius-s)}.button.button-sm{font-size:.875rem;font-size:var(--ace-size-14);padding:.5rem 1rem;padding:var(--ace-size-8) var(--ace-size-16)}.button.button-lg{border-radius:.375rem;border-radius:var(--ace-radius-m);font-size:1.25rem;font-size:var(--ace-size-20);padding:1rem 2rem;padding:var(--ace-size-16) var(--ace-size-32)}.button-group{display:flex;flex-wrap:wrap;gap:10px;justify-content:inherit;width:100%}.bg-white{background-color:#f4ece8;background-color:var(--ace-color-light);color:#090707;color:var(--ace-color-dark)}.bg-dark{background-color:#090707;background-color:var(--ace-color-dark)}.bg-app,.bg-dark{color:#f4ece8;color:var(--ace-color-light)}.bg-app{background-color:#301b1b;background-color:var(--ace-color-brand-app)}.bg-wordpress{background-color:#1d1d38;background-color:var(--ace-color-brand-wordpress)}.bg-database,.bg-wordpress{color:#f4ece8;color:var(--ace-color-light)}.bg-database{background-color:#152816;background-color:var(--ace-color-brand-database)}.bg-static{background-color:#291f10;background-color:var(--ace-color-brand-static);color:#f4ece8;color:var(--ace-color-light)}.text-highlight-cyan{background-color:#ffa06c;background-color:var(--ace-color-highlight-light);color:inherit}.text-highlight-blue-dark{background-color:#ff955e;background-color:var(--ace-color-highlight-dark);color:#f4ece8;color:var(--ace-color-light)}.text-highlight-light{background-color:#ffa06c;background-color:var(--ace-color-highlight-light);color:#363132;color:var(--ace-color-dark-medium)}.text-highlight-dark{background-color:#ff955e;background-color:var(--ace-color-highlight-dark);color:#181516}.container{align-items:flex-start;display:flex;flex-direction:column;height:100%;justify-content:center;max-width:1100px;padding:2.5rem;position:relative}.container.container-centered{align-items:center;text-align:center}.container.row{align-items:center;flex-direction:row;flex-wrap:wrap-reverse;gap:2rem}.container.row.mincontainer{padding:.9rem}.container.row.glass{padding-inline:2rem}.container.row.reverse{flex-direction:row-reverse}.container.row.container-wide{padding-left:3rem;padding-right:0}@media screen and (max-width:45rem){.container.row,.container.row.container-wide{padding-inline:2rem}}.container.glass{backdrop-filter:blur(14px);background:#ffffff1a;border-radius:8px;box-shadow:0 5px 7px #00000040;margin:2rem}@media screen and (max-width:45rem){.container{padding:2rem}}.flex{display:flex;flex-direction:column}.flex.flex-centered{align-items:center}.col-3{flex:0 0 calc(25% - 1rem);justify-content:inherit;max-width:calc(25% - 1rem)}@media screen and (max-width:45rem){.col-3{flex:0 0 100%;max-width:100%}}.col-4{flex:0 0 calc(33.33333% - 1rem);justify-content:inherit;max-width:calc(33.33333% - 1rem)}@media screen and (max-width:45rem){.col-4{flex:0 0 100%;max-width:100%}}.col-5{flex:0 0 calc(41.66667% - 1rem);justify-content:inherit;max-width:calc(41.66667% - 1rem)}@media screen and (max-width:45rem){.col-5{flex:0 0 100%;max-width:100%}}.col-6{flex:0 0 calc(50% - 1rem);justify-content:inherit;max-width:calc(50% - 1rem)}@media screen and (max-width:45rem){.col-6{flex:0 0 100%;max-width:100%}}.col-7{flex:0 0 calc(58.33333% - 1rem);justify-content:inherit;max-width:calc(58.33333% - 1rem)}@media screen and (max-width:45rem){.col-7{flex:0 0 100%;max-width:100%}}.col-8{flex:0 0 calc(66.66667% - 1rem);justify-content:inherit;max-width:calc(66.66667% - 1rem)}@media screen and (max-width:45rem){.col-8{flex:0 0 100%;max-width:100%}}.col-9{flex:0 0 calc(75% - 1rem);justify-content:inherit;max-width:calc(75% - 1rem)}@media screen and (max-width:45rem){.col-9{flex:0 0 100%;max-width:100%}.col-mobile{display:none}}.img{width:100%}.background-image{background-image:var(--ace-background-image);background-position:50%;background-repeat:no-repeat;background-size:cover}.mincontainer .img{border-radius:8px}.block-0{margin-block:0}@media screen and (max-width:45rem){.block-0{margin-block:0}}.block-1{margin-block:1rem}@media screen and (max-width:45rem){.block-1{margin-block:0}}.block-2{margin-block:2rem}@media screen and (max-width:45rem){.block-2{margin-block:0}}.block-3{margin-block:3rem}@media screen and (max-width:45rem){.block-3{margin-block:0}}.block-4{margin-block:4rem}@media screen and (max-width:45rem){.block-4{margin-block:0}}.block-5{margin-block:5rem}@media screen and (max-width:45rem){.block-5{margin-block:0}}.block-6{margin-block:6rem}@media screen and (max-width:45rem){.block-6{margin-block:0}}.block-7{margin-block:7rem}@media screen and (max-width:45rem){.block-7{margin-block:0}}.block-8{margin-block:8rem}@media screen and (max-width:45rem){.block-8{margin-block:0}}.block-9{margin-block:9rem}@media screen and (max-width:45rem){.block-9{margin-block:0}}.block-10{margin-block:10rem}@media screen and (max-width:45rem){.block-10{margin-block:0}}.article-wide{margin-left:-3rem;width:calc(100% + 6rem)}@media screen and (max-width:51rem){.article-wide{margin-left:0;width:100%}}.rounded{border-radius:.5rem}.article-normal{width:100%}h1,h2,h3,h4,h5,h6{font-family:Reckless Neue,Didot,Bodoni MT,"Noto Serif Display",URW Palladio L,P052,Sylfaen,serif;font-weight:300}.container{font-family:Pathway Extreme,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif}a{color:#ff6728;color:var(--ace-color-link-dark)}.bg-white a{color:#ff5718;color:var(--ace-color-link-light)}.title{line-height:1.1;margin:0}.text,.title{color:inherit;word-break:break-word}.text{line-height:1.5;margin-bottom:1.3rem;white-space:pre-line}.wysiwyg,.wysiwyg p{margin-block:0}.text-highlight{border-radius:.25rem;display:inline-block;margin-top:.1rem;padding:.2rem .4rem;-webkit-text-decoration:none;text-decoration:none;white-space:nowrap}.font-size-1{font-size:1rem}@media screen and (max-width:45rem){.font-size-1{font-size:.85rem}}.font-size-2{font-size:1.125rem}@media screen and (max-width:45rem){.font-size-2{font-size:.95625rem}}.font-size-3{font-size:1.25rem}@media screen and (max-width:45rem){.font-size-3{font-size:1.0625rem}}.font-size-4{font-size:1.375rem}@media screen and (max-width:45rem){.font-size-4{font-size:1.16875rem}}.font-size-5{font-size:1.5rem}@media screen and (max-width:45rem){.font-size-5{font-size:1.275rem}}.font-size-6{font-size:1.625rem}@media screen and (max-width:45rem){.font-size-6{font-size:1.38125rem}}.font-size-7{font-size:1.75rem}@media screen and (max-width:45rem){.font-size-7{font-size:1.4875rem}}.font-size-8{font-size:1.875rem}@media screen and (max-width:45rem){.font-size-8{font-size:1.59375rem}}.font-size-9{font-size:2rem}@media screen and (max-width:45rem){.font-size-9{font-size:1.7rem}}.font-size-10{font-size:2.125rem}@media screen and (max-width:45rem){.font-size-10{font-size:1.80625rem}}.font-size-11{font-size:2.25rem}@media screen and (max-width:45rem){.font-size-11{font-size:1.9125rem}}.font-size-12{font-size:2.375rem}@media screen and (max-width:45rem){.font-size-12{font-size:2.01875rem}}.font-size-13{font-size:2.5rem}@media screen and (max-width:45rem){.font-size-13{font-size:2.125rem}}.font-size-14{font-size:2.625rem}@media screen and (max-width:45rem){.font-size-14{font-size:2.23125rem}}.font-size-15{font-size:2.75rem}@media screen and (max-width:45rem){.font-size-15{font-size:2.3375rem}}.font-size-16{font-size:2.875rem}@media screen and (max-width:45rem){.font-size-16{font-size:2.44375rem}}.font-size-17{font-size:3rem}@media screen and (max-width:45rem){.font-size-17{font-size:2.55rem}}.font-size-18{font-size:3.125rem}@media screen and (max-width:45rem){.font-size-18{font-size:2.65625rem}}.font-size-19{font-size:3.25rem}@media screen and (max-width:45rem){.font-size-19{font-size:2.7625rem}}.font-size-20{font-size:3.375rem}@media screen and (max-width:45rem){.font-size-20{font-size:2.86875rem}}.font-size-21{font-size:3.5rem}@media screen and (max-width:45rem){.font-size-21{font-size:2.975rem}}.font-size-22{font-size:3.625rem}@media screen and (max-width:45rem){.font-size-22{font-size:3.08125rem}}.font-size-23{font-size:3.75rem}@media screen and (max-width:45rem){.font-size-23{font-size:3.1875rem}}.font-size-24{font-size:3.875rem}@media screen and (max-width:45rem){.font-size-24{font-size:3.29375rem}}.font-size-25{font-size:4rem}@media screen and (max-width:45rem){.font-size-25{font-size:3.4rem}}.font-size-26{font-size:4.125rem}@media screen and (max-width:45rem){.font-size-26{font-size:3.50625rem}}.font-size-27{font-size:4.25rem}@media screen and (max-width:45rem){.font-size-27{font-size:3.6125rem}}.font-size-28{font-size:4.375rem}@media screen and (max-width:45rem){.font-size-28{font-size:3.71875rem}}.font-size-29{font-size:4.5rem}@media screen and (max-width:45rem){.font-size-29{font-size:3.825rem}}.font-size-30{font-size:4.625rem}@media screen and (max-width:45rem){.font-size-30{font-size:3.93125rem}}.font-size-31{font-size:4.75rem}@media screen and (max-width:45rem){.font-size-31{font-size:4.0375rem}}.font-size-32{font-size:4.875rem}@media screen and (max-width:45rem){.font-size-32{font-size:4.14375rem}}.font-size-33{font-size:5rem}@media screen and (max-width:45rem){.font-size-33{font-size:4.25rem}}.font-size-34{font-size:5.125rem}@media screen and (max-width:45rem){.font-size-34{font-size:4.35625rem}}.font-size-35{font-size:5.25rem}@media screen and (max-width:45rem){.font-size-35{font-size:4.4625rem}}.font-size-36{font-size:5.375rem}@media screen and (max-width:45rem){.font-size-36{font-size:4.56875rem}}.font-size-37{font-size:5.5rem}@media screen and (max-width:45rem){.font-size-37{font-size:4.675rem}}.font-size-38{font-size:5.625rem}@media screen and (max-width:45rem){.font-size-38{font-size:4.78125rem}}.font-size-39{font-size:5.75rem}@media screen and (max-width:45rem){.font-size-39{font-size:4.8875rem}}.font-size-40{font-size:5.875rem}@media screen and (max-width:45rem){.font-size-40{font-size:4.99375rem}}.font-size-41{font-size:6rem}@media screen and (max-width:45rem){.font-size-41{font-size:5.1rem}}.font-size-42{font-size:6.125rem}@media screen and (max-width:45rem){.font-size-42{font-size:5.20625rem}}.font-size-43{font-size:6.25rem}@media screen and (max-width:45rem){.font-size-43{font-size:5.3125rem}}.font-size-44{font-size:6.375rem}@media screen and (max-width:45rem){.font-size-44{font-size:5.41875rem}}.font-size-45{font-size:6.5rem}@media screen and (max-width:45rem){.font-size-45{font-size:5.525rem}}.font-size-46{font-size:6.625rem}@media screen and (max-width:45rem){.font-size-46{font-size:5.63125rem}}.font-size-47{font-size:6.75rem}@media screen and (max-width:45rem){.font-size-47{font-size:5.7375rem}}.font-size-48{font-size:6.875rem}@media screen and (max-width:45rem){.font-size-48{font-size:5.84375rem}}.font-size-49{font-size:7rem}@media screen and (max-width:45rem){.font-size-49{font-size:5.95rem}}.font-size-50{font-size:7.125rem}@media screen and (max-width:45rem){.font-size-50{font-size:6.05625rem}}.font-size-51{font-size:7.25rem}@media screen and (max-width:45rem){.font-size-51{font-size:6.1625rem}}.paragraph-size-1{font-size:.7rem}@media screen and (max-width:45rem){.paragraph-size-1{font-size:.595rem}}.paragraph-size-2{font-size:.8rem}@media screen and (max-width:45rem){.paragraph-size-2{font-size:.68rem}}.paragraph-size-3{font-size:.9rem}@media screen and (max-width:45rem){.paragraph-size-3{font-size:.765rem}}.paragraph-size-4{font-size:1rem}@media screen and (max-width:45rem){.paragraph-size-4{font-size:.85rem}}.paragraph-size-5{font-size:1.1rem}@media screen and (max-width:45rem){.paragraph-size-5{font-size:.935rem}}.paragraph-size-6{font-size:1.2rem}@media screen and (max-width:45rem){.paragraph-size-6{font-size:1.02rem}}.paragraph-size-7{font-size:1.3rem}@media screen and (max-width:45rem){.paragraph-size-7{font-size:1.105rem}}.paragraph-size-8{font-size:1.4rem}@media screen and (max-width:45rem){.paragraph-size-8{font-size:1.19rem}}.paragraph-size-9{font-size:1.5rem}@media screen and (max-width:45rem){.paragraph-size-9{font-size:1.275rem}}@font-face{font-display:fallback;font-family:Pathway Extreme;font-style:normal;font-weight:100 900;src:url(https://kinsta.com/a-c-e/v1/fonts/pathway-extreme-variable.woff2) format("woff2")}@font-face{font-display:fallback;font-family:Reckless Neue;font-style:normal;font-weight:300;src:url(https://kinsta.com/a-c-e/v1/fonts/reckless-neue-light.woff2) format("woff2")}@font-face{font-display:fallback;font-family:Reckless Neue;font-style:normal;font-weight:400;src:url(https://kinsta.com/a-c-e/v1/fonts/reckless-neue-regular.woff2) format("woff2")}:host,:root{--ace-color-dark:#090707;--ace-color-dark-strong:#1c1819;--ace-color-dark-medium:#363132;--ace-color-dark-weak:#4c4243;--ace-color-dark-text-strong:#0e0d0e;--ace-color-dark-text-medium:#252122;--ace-color-dark-text-weak:#453d3e;--ace-color-dark-border-strong:#7d6665;--ace-color-white:#fff;--ace-color-light:#f4ece8;--ace-color-light-strong:#f2e9e3;--ace-color-light-medium:#dac6bd;--ace-color-light-weak:#c4aba4;--ace-color-text-light-strong:#f9f5f3;--ace-color-text-light-medium:#eaddd5;--ace-color-text-light-medium-2:#f5ede9;--ace-color-text-light-weak:#cab2aa;--ace-color-text-light-weak-2:#ad928c;--ace-color-light-border-strong:#947976;--ace-color-brand-app:#301b1b;--ace-color-brand-wordpress:#1d1d38;--ace-color-brand-database:#152816;--ace-color-brand-static:#291f10;--ace-color-highlight-light:#ffa06c;--ace-color-highlight-dark:#ff955e;--ace-color-link-light:#ff5718;--ace-color-link-dark:#ff6728;--ace-size-4:0.25rem;--ace-size-8:0.5rem;--ace-size-12:0.75rem;--ace-size-14:0.875rem;--ace-size-16:1rem;--ace-size-20:1.25rem;--ace-size-24:1.5rem;--ace-size-32:2rem;--ace-size-40:2.5rem;--ace-size-48:3rem;--ace-size-56:3.5rem;--ace-radius-s:0.25rem;--ace-radius-m:0.375rem}</style><div><div class="bg-app article-normal null background-image" style="--ace-background-image: url(&#39;/a-c-e/v1/media/TxFAaI5eUeNCrRvAaprujTix1NHI1IJXiIp4gAK9.png&#39;); background-position: 50% 49%;"><div class="flex flex-centered"><div class="container container-centered block-0" style="max-width: 61rem;"><h3 class="title font-size-12">We can migrate your sites for free</h3><p class="text paragraph-size-4"><span>Try WordPress Hosting risk-free with unlimited migrations and a 30-day money-back guarantee.</span></p><div class="button-group"><a href="https://kinsta.com/wordpress-migration/" class="button button-secondary button-sm"><span>Get started</span></a></div></div></div></div></div></template></div></aside></main>
+<footer class="site-footer container spectra-variables">
+    <nav class="site-footer__nav" aria-label="Footer navigation"><ul id="menu-footer-menu" class="menu"><li id="menu-item-95015" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-95015"><h3>Products</h3>
+<ul class="sub-menu">
+	<li id="menu-item-107224" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-107224"><a href="https://kinsta.com/wordpress-hosting/">Managed Hosting for WordPress</a></li>
+	<li id="menu-item-136895" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136895"><a href="https://kinsta.com/application-hosting/">Web Application Hosting</a></li>
+	<li id="menu-item-136782" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-136782"><a href="https://kinsta.com/database-hosting/">Managed Database Hosting</a></li>
+	<li id="menu-item-166240" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-166240"><a href="https://kinsta.com/static-site-hosting/">Static Site Hosting</a></li>
+	<li id="menu-item-137354" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-137354"><a href="https://kinsta.com/pricing/">Pricing</a></li>
+</ul>
+</li>
+<li id="menu-item-95011" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-95011"><h3>Feature highlights</h3>
+<ul class="sub-menu">
+	<li id="menu-item-193324" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-193324"><a href="https://kinsta.com/add-ons/kinsta-automatic-updates/">Kinsta Automatic Updates</a></li>
+	<li id="menu-item-95024" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95024"><a href="https://kinsta.com/cloudflare-integration/">Cloudflare integration</a></li>
+	<li id="menu-item-169229" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-169229"><a href="https://kinsta.com/docs/kinsta-api/">Kinsta API</a></li>
+	<li id="menu-item-95041" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95041"><a href="https://kinsta.com/kinsta-support/">Expert support</a></li>
+	<li id="menu-item-95021" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95021"><a href="https://kinsta.com/wordpress-hosting/migration/">Free WordPress migrations</a></li>
+	<li id="menu-item-95028" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95028"><a href="https://kinsta.com/apm-tool/">APM tool</a></li>
+	<li id="menu-item-95029" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95029"><a href="https://kinsta.com/devkinsta/">DevKinsta</a></li>
+	<li id="menu-item-149905" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-149905"><a href="https://kinsta.com/edge-caching/">Edge Caching</a></li>
+	<li id="menu-item-180624" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-180624"><a href="https://kinsta.com/wordpress-hosting/dedicated/">Dedicated Hosting for WordPress</a></li>
+	<li id="menu-item-118367" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-118367"><a href="https://kinsta.com/add-ons/">Add-ons</a></li>
+</ul>
+</li>
+<li id="menu-item-170652" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-170652"><h3>Use cases</h3>
+<ul class="sub-menu">
+	<li id="menu-item-95023" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95023"><a href="https://kinsta.com/wordpress-hosting/enterprise/">Enterprise</a></li>
+	<li id="menu-item-95670" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95670"><a href="https://kinsta.com/wordpress-hosting/agencies/">Agency</a></li>
+	<li id="menu-item-191624" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-191624"><a href="https://kinsta.com/wordpress-hosting/education/">Education</a></li>
+	<li id="menu-item-112328" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-112328"><a href="https://kinsta.com/wordpress-hosting/woocommerce/">WooCommerce store</a></li>
+	<li id="menu-item-170655" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-170655"><a href="https://kinsta.com/wordpress-hosting/small-business/">Small business</a></li>
+	<li id="menu-item-170654" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-170654"><a href="https://kinsta.com/wordpress-hosting/nonprofits/">Non-profit organization</a></li>
+	<li id="menu-item-124120" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-124120"><a href="https://kinsta.com/wordpress-hosting/single-sites/">Single high-resource site</a></li>
+	<li id="menu-item-95040" class="menu-item menu-item-type-post_type_archive menu-item-object-case_studies menu-item-95040"><a href="https://kinsta.com/clients/">Case studies</a></li>
+</ul>
+</li>
+<li id="menu-item-95012" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-95012"><h3>Resources</h3>
+<ul class="sub-menu">
+	<li id="menu-item-109761" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-109761"><a href="https://kinsta.com/docs/">Documentation</a></li>
+	<li id="menu-item-162064" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-162064"><a href="https://kinsta.com/changelog/">Changelog</a></li>
+	<li id="menu-item-95034" class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent menu-item-95034"><a href="https://kinsta.com/blog/">Blog</a></li>
+	<li id="menu-item-170656" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-170656"><a href="https://kinsta.com/wordpress-newsletter/">Kinsta Newsletter</a></li>
+	<li id="menu-item-136781" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-136781"><a href="https://kinsta.com/tools/">Development tools</a></li>
+	<li id="menu-item-99029" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-99029"><a href="https://kinsta.com/kinsta-alternatives/">Kinsta vs competitors</a></li>
+	<li id="menu-item-102055" class="menu-item menu-item-type-post_type_archive menu-item-object-agency menu-item-102055"><a href="https://kinsta.com/agency-directory/">Agency directory</a></li>
+	<li id="menu-item-95058" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-95058"><a href="https://status.kinsta.com/">System Status</a></li>
+	<li id="menu-item-95030" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95030"><a href="https://kinsta.com/resources/">All resources</a></li>
+</ul>
+</li>
+<li id="menu-item-95013" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-95013"><h3>Company</h3>
+<ul class="sub-menu">
+	<li id="menu-item-95043" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95043"><a href="https://kinsta.com/about-us/">About us</a></li>
+	<li id="menu-item-95045" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95045"><a href="https://kinsta.com/why-us/">Why choose Kinsta</a></li>
+	<li id="menu-item-95046" class="menu-item menu-item-type-post_type_archive menu-item-object-job menu-item-95046"><a href="https://kinsta.com/careers/">Careers</a></li>
+	<li id="menu-item-95048" class="menu-item menu-item-type-post_type_archive menu-item-object-partner menu-item-95048"><a href="https://kinsta.com/partners/">Partners</a></li>
+	<li id="menu-item-136896" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-136896"><a href="https://kinsta.com/affiliates/">Affiliate program</a></li>
+	<li id="menu-item-199338" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-199338"><a href="https://kinsta.com/agency-partner-program/">Agency Partner Program</a></li>
+	<li id="menu-item-95047" class="menu-item menu-item-type-post_type_archive menu-item-object-news menu-item-95047"><a href="https://kinsta.com/press/">Press</a></li>
+	<li id="menu-item-162731" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-162731"><a href="https://trust.kinsta.com/">Security and trust</a></li>
+	<li id="menu-item-186950" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-186950"><a href="https://kinsta.com/legal/">Legal and Privacy</a></li>
+	<li id="menu-item-95049" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-95049"><a href="https://kinsta.com/contact-us/">Contact Us</a></li>
+</ul>
+</li>
+</ul></nav><div class="site-footer__security">
+    <div class="site-footer__security__text">
+        <h4>We take security and privacy seriously</h4>
+        Learn more about        <a href="https://trust.kinsta.com/">
+            security and compliance at Kinsta        </a>
+    </div>
+    <ul class="site-footer__security__badges">
+        <li>SOC 2 Type II</li>
+        <li>ISO 27001</li>
+        <li>GDPR</li>
+        <li>CCPA</li>
+    </ul>
+</div>
+<div class="site-footer__footbar theme--dark spectra-variables">
+    <div class="site-footer__footbar__start-group">
+        <div class="site-footer__logo">
+            <svg class="icon icon--logo" aria-hidden="true" focusable="false"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#logo"></use></svg>        </div>
+        <nav class="site-footer__social">
+    <ul>
+                                <li>
+                <a class="site-footer__social__link" href="https://github.com/kinsta/" target="_blank" rel="noopener noreferrer">
+                    <svg class="icon icon--github" aria-hidden="true" focusable="false" title="Kinsta on GitHub"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#github"></use></svg><span class="screen-reader-text">Kinsta on GitHub</span>                </a>
+            </li>
+                                <li>
+                <a class="site-footer__social__link" href="https://twitter.com/kinsta" target="_blank" rel="noopener noreferrer">
+                    <svg class="icon icon--twitter" aria-hidden="true" focusable="false" title="Kinsta on Twitter"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#twitter"></use></svg><span class="screen-reader-text">Kinsta on Twitter</span>                </a>
+            </li>
+                                <li>
+                <a class="site-footer__social__link" href="https://www.youtube.com/kinsta" target="_blank" rel="noopener noreferrer">
+                    <svg class="icon icon--youtube" aria-hidden="true" focusable="false" title="Kinsta on YouTube"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#youtube"></use></svg><span class="screen-reader-text">Kinsta on YouTube</span>                </a>
+            </li>
+                                <li>
+                <a class="site-footer__social__link" href="https://www.facebook.com/kinstahosting" target="_blank" rel="noopener noreferrer">
+                    <svg class="icon icon--facebook" aria-hidden="true" focusable="false" title="Kinsta on Facebook"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#facebook"></use></svg><span class="screen-reader-text">Kinsta on Facebook</span>                </a>
+            </li>
+                                <li>
+                <a class="site-footer__social__link" href="https://www.linkedin.com/company/kinsta/" target="_blank" rel="noopener noreferrer">
+                    <svg class="icon icon--linkedin" aria-hidden="true" focusable="false" title="Kinsta on LinkedIn"><use xlink:href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#linkedin"></use></svg><span class="screen-reader-text">Kinsta on LinkedIn</span>                </a>
+            </li>
+            </ul>
+</nav>
+    </div>
+            <div class="site-footer__language">
+            <label class="language-select-label"><span class="screen-reader-text">Switch language</span><select class="language-select site-footer__language__options"><option lang="de" value="https://kinsta.com/de/blog/was-ist-github/">Deutsch</option><option lang="en" value="https://kinsta.com/blog/what-is-github/" selected="selected">English</option><option lang="es" value="https://kinsta.com/es/blog/que-es-github/">Español</option><option lang="fr" value="https://kinsta.com/fr/blog/base-de-connaissances-github/">Français</option><option lang="it" value="https://kinsta.com/it/blog/cosa-e-github/">Italiano</option><option lang="ja" value="https://kinsta.com/jp/blog/what-is-github/">日本語</option><option lang="pt" value="https://kinsta.com/pt/blog/que-github/">Português</option></select></label>        </div>
+    </div>
+<p class="site-footer__footnote">
+    <small>© 2013 - 2025 Kinsta Inc. All rights reserved.</small>
+    <small>Kinsta®, MyKinsta®, and DevKinsta® are trademarks owned by Kinsta Inc.</small>
+    <small class="site-footer__footnote-disclaimer">The WordPress® trademark is the intellectual property of the WordPress Foundation, and the Woo® and WooCommerce® trademarks are the intellectual property of WooCommerce, Inc. Uses of the WordPress®, Woo®, and WooCommerce® names in this website are for identification purposes only and do not imply an endorsement by WordPress Foundation or WooCommerce, Inc. Kinsta is not endorsed or owned by, or affiliated with, the WordPress Foundation or WooCommerce, Inc.</small>
+</p>
+
+</footer>
+<script type="text/javascript" src="./index_files/jquery.min.js.preuzmi" id="jquery-core-js"></script>
+<script type="text/javascript" src="./index_files/jquery-migrate.min.js.preuzmi" id="jquery-migrate-js"></script>
+<script type="text/javascript" src="./index_files/jquery.form.min.js.preuzmi" id="jquery-form-js"></script>
+<script type="text/javascript" src="./index_files/hooks.min.js.preuzmi" id="wp-hooks-js"></script>
+<script type="text/javascript" src="./index_files/i18n.min.js.preuzmi" id="wp-i18n-js"></script>
+<script type="text/javascript" id="wp-i18n-js-after">
+/* <![CDATA[ */
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+/* ]]> */
+</script>
+<script type="text/javascript" id="kinsta-js-main-js-extra">
+/* <![CDATA[ */
+var kinsta = {"ajaxurl":"https:\/\/kinsta.com\/wp-admin\/admin-ajax.php","apiUrl":"https:\/\/kinsta.com\/wp-json\/","kinstanonce":"782e7f2618","stripe_public_key":"pk_live_r16EiSaRITiPDMKQjLeoOviT","sentry_key":null,"env":"production","chevronRight":"<svg  class=\"icon icon--chevron color--purple\" aria-hidden=\"true\" focusable=\"false\"><use xlink:href=\"https:\/\/kinsta.com\/wp-content\/themes\/kinsta\/dist\/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#chevron\" \/><\/svg>","chevronLeft":"<svg  class=\"icon icon--chevron color--purple icon--reverse\" aria-hidden=\"true\" focusable=\"false\"><use xlink:href=\"https:\/\/kinsta.com\/wp-content\/themes\/kinsta\/dist\/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#chevron\" \/><\/svg>","check_m":"<svg  class=\"icon icon--check color--purple\" aria-hidden=\"true\" focusable=\"false\"><use xlink:href=\"https:\/\/kinsta.com\/wp-content\/themes\/kinsta\/dist\/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#check\" \/><\/svg>","translations":{"thanksForSubscribing":"Thanks for subscribing!","validationRequired":"Please fill out this field","validationEmail":"Please provide a valid email address","validationPassword":"Password must contain a min. of 6 characters, at least one lowercase and capital letter, and a number","validationDuplicate":"The two fields do not match","validationVatInvalidCountry":"The country code of your VAT number does not match your selected country","validationVatInvalidFormat":"The entered VAT number is invalid","validationVatInvalidVies":"The entered VAT number could not be verified by the EU VIES system","validationCard":"Your card details are incorrect","validationFreeEmail":"Email already in use"},"svg_sprite":"https:\/\/kinsta.com\/wp-content\/themes\/kinsta\/dist\/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927","urls":{"api":"https:\/\/kinsta.com\/wp-json\/","ajax":"https:\/\/kinsta.com\/wp-admin\/admin-ajax.php","terms":"https:\/\/kinsta.com\/legal\/terms-service\/","privacy":"https:\/\/kinsta.com\/legal\/privacy-policy\/","home":"https:\/\/kinsta.com\/","theme":"https:\/\/kinsta.com\/wp-content\/themes\/kinsta","cookieSettings":"https:\/\/kinsta.com\/cookie-settings\/"},"contact_terms_html":"<div class=\"form-control mt--15 terms-checkbox\" data-state=\"neutral\">\n  <div class=\"control-container\">\n          <p><small>By submitting this form: You agree to the processing of the submitted personal data in accordance with Kinsta's <a class=\"unslidelink--text\" target=\"_blank\" href=\"https:\/\/kinsta.com\/legal\/privacy-policy\/\">Privacy Policy<\/a>, including the transfer of data to the United States.<\/small><\/p>\n              <label class=\"checkbox-label row nocol js-marketing-optin\">\n        <span class=\"checkbox mr--8\">\n          <input name=\"marketing_opt_in\" type=\"checkbox\" checked \/>\n          <span class=\"indicator\"><\/span>\n        <\/span>\n                  <p class=\"mt--0 mb--0\"><small>You also agree to receive information from Kinsta related to our services, events, and promotions. You may unsubscribe at any time by following the instructions in the communications received.<\/small><\/p>\n              <\/label>\n      <\/div>\n<\/div>\n","maintenanceMode":"","timeFormat":"H:i","dateFormat":"F j, Y","defaultPlan":"wp-2","defaultPlanInterval":"year","cookiesBar":{"isOpen":false},"globalBanner":{"text":"Try Kinsta Now - First Month Free!","link":"https:\/\/kinsta.com\/pricing\/","button_label":"","event_label":"try-kinsta-now-f","hash":"adf5752883d063003bb5db9057f54c32","isOpen":false},"newsletterCTA":{"isOpen":false}};
+var kinstaVatRates = {"AT":"0.2","BE":"0.21","BG":"0.2","HR":"0.25","CY":"0.19","CZ":"0.21","DK":"0.25","EE":"0.24","FI":"0.255","FR":"0.2","DE":"0.19","GR":"0.24","HU":"0.27","IE":"0.23","IT":"0.22","LV":"0.21","LT":"0.21","LU":"0.17","MT":"0.18","NL":"0.21","PL":"0.23","PT":"0.23","RO":"0.21","SK":"0.23","SI":"0.22","ES":"0.21","SE":"0.25","GB":"0.2"};
+var kinstaFloatingContactText = {"termsHtml":"<div class=\"form-control mt--15 terms-checkbox\" data-state=\"neutral\">\n  <div class=\"control-container\">\n          <p><small>By submitting this form: You agree to the processing of the submitted personal data in accordance with Kinsta's <a class=\"unslidelink--text\" target=\"_blank\" href=\"https:\/\/kinsta.com\/legal\/privacy-policy\/\">Privacy Policy<\/a>, including the transfer of data to the United States.<\/small><\/p>\n              <label class=\"checkbox-label row nocol js-marketing-optin\">\n        <span class=\"checkbox mr--8\">\n          <input name=\"marketing_opt_in\" type=\"checkbox\" checked \/>\n          <span class=\"indicator\"><\/span>\n        <\/span>\n                  <p class=\"mt--0 mb--0\"><small>You also agree to receive information from Kinsta related to our services, events, and promotions. You may unsubscribe at any time by following the instructions in the communications received.<\/small><\/p>\n              <\/label>\n      <\/div>\n<\/div>\n"};
+/* ]]> */
+</script>
+<script type="text/javascript" id="kinsta-js-main-js-before">
+/* <![CDATA[ */
+var singularState = {"postId":195479,"postSlug":"what-is-github","postType":"post","languages":["it","pt","fr","de","jp","es"],"currentLanguage":"en"}
+var kinstaContactFormState = {"userId":195479,"userAge":1762376415,"recentPosts":[{"title":"Unlocking new possibilities with the WordPress Interactivity API","thumbnail":"https:\/\/kinsta.com\/wp-content\/uploads\/2025\/10\/how-to-create-interactive-blocks-800x400.png","permalink":"https:\/\/kinsta.com\/blog\/wordpress-interactivity-api\/"},{"title":"Kinsta Launches Bandwidth-Based Pricing to Give Website Owners and Developers More Hosting Control","thumbnail":"https:\/\/kinsta.com\/wp-content\/uploads\/2025\/11\/kinstas-new-bandwidth-pricing-option-pr-800x400.png","permalink":"https:\/\/kinsta.com\/blog\/kinsta-launches-bandwidth-based-pricing\/"}],"nonce":"4bbd5014d0","isEnabled":true,"isFloatingEnabled":false,"isContactFormPage":false}
+var siteState = {"adminAjaxUrl":"https:\/\/kinsta.com\/wp-admin\/admin-ajax.php","restBaseUrl":"https:\/\/kinsta.com\/wp-json\/kinsta\/v1","restNonce":"4bbd5014d0","siteEnv":"production"}
+/* ]]> */
+</script>
+<script type="text/javascript" src="./index_files/main.js.preuzmi" id="kinsta-js-main-js"></script><div><div class="popup-newsletter-cta is-hidden" aria-hidden="true"><div class="popup-newsletter-cta__inner"><button class="button button--purple popup-newsletter-cta__close"><span class="screen-reader-text">Close</span><svg class="icon icon--cross" aria-hidden="true" focusable="false"><use href="https://kinsta.com/wp-content/themes/kinsta/dist/sprite.svg?v=52618271a214e526cf8f7b6b5c2d0927#cross"></use></svg></button><h3 class="popup-newsletter-cta__title has-large-font-size">Subscribe to the newsletter</h3><form class="contact-form__form" data-hs-cf-bound="true" style="opacity: 1;"><div class="input-with-button contact-form__form__full"><label class="contact-form__form__input contact-form__form__input-email input-contained" for="contact-form-email">Work Email<input type="email" name="email" id="contact-form-email" autocomplete="email" required="" placeholder="Enter your work email"></label><button class="button button--purple" type="submit">Subscribe</button></div><div class="contact-form__form__legal form-control mt--15 terms-checkbox"><div class="control-container"><p><small>By submitting this form: You agree to the processing of the submitted personal data in accordance with Kinsta's <a class="unslidelink--text" target="_blank" href="https://kinsta.com/legal/privacy-policy/">Privacy Policy</a>, including the transfer of data to the United States.</small></p><label class="checkbox-label row nocol" for="marketing-opt-in"><span class="checkbox mr--8"><input id="marketing-opt-in" name="marketing_opt_in" type="checkbox"><span class="indicator"></span></span><p class="mt--0 mb--0"><small>You also agree to receive information from Kinsta related to our services, events, and promotions. You may unsubscribe at any time by following the instructions in the communications received.</small></p></label></div></div></form></div></div></div><script src="./index_files/saved_resource" async="" defer=""></script>
+<script type="text/javascript" id="wordlift-js-extra">
+/* <![CDATA[ */
+var wlSettings = {"ajaxUrl":"https:\/\/kinsta.com\/wp-admin\/admin-ajax.php","apiUrl":"https:\/\/kinsta.com\/wl-api\/","jsonld_url":"https:\/\/kinsta.com\/wp-json\/wordlift\/v1\/jsonld\/","postId":"195479","jsonld_enabled":""};
+/* ]]> */
+</script>
+<script type="text/javascript" src="./index_files/bundle.js.preuzmi" id="wordlift-js"></script>
+<script type="text/javascript" id="wordlift-cloud-js-extra">
+/* <![CDATA[ */
+var _wlCloudSettings = {"selector":"a.wl-entity-page-link","url":"https:\/\/kinsta.com\/wp-json\/wordlift\/v1\/jsonld"};
+/* ]]> */
+</script>
+<script type="text/javascript" defer="defer" src="./index_files/wordlift-cloud.js.preuzmi" id="wordlift-cloud-js"></script>
+
+
+<div><div id="cookies-bar" class="cookies-bar" style="display: none;"><div class="cookies-bar__inner" style="display: none;"><h4 class="cookies-bar__title">We care about your privacy</h4><p class="cookies-bar__text">We use cookies for analytics and improved functionality to improve your website experience.</p><div class="cookies-bar_button_group"><button class="button button--purple button--small">Accept All</button><button class="button button--purple button--small">Decline non-essential</button><button class="button button--purple button--small button--secondary">Cookie Settings</button></div></div></div></div><iframe name="__privateStripeMetricsController9130" frameborder="0" allowtransparency="true" scrolling="no" role="presentation" allow="payment *" src="./index_files/m-outer-3437aaddcdf6922d623e172c2d6f9278.html" aria-hidden="true" tabindex="-1" style="border: none !important; margin: 0px !important; padding: 0px !important; width: 1px !important; min-width: 100% !important; overflow: hidden !important; display: block !important; visibility: hidden !important; position: fixed !important; height: 1px !important; pointer-events: none !important; user-select: none !important;"></iframe><script src="./index_files/tag.js.preuzmi" async="" defer=""></script><script src="./index_files/3661.js.preuzmi" async="" defer=""></script><script src="./index_files/3344.js.preuzmi" async="" defer=""></script><script src="./index_files/js(4)" async="" defer=""></script><script src="./index_files/gtm.js.preuzmi" async="" defer=""></script><script src="./index_files/6635519(2).js.preuzmi" async="" defer=""></script><script src="./index_files/insight.min.js.preuzmi" async="" defer=""></script><img id="podscribe-request" alt="" aria-hidden="true" src="./index_files/tag" style="display: none;"><div id="batBeacon64416022131" style="width: 0px; height: 0px; display: none; visibility: hidden;"><img id="batBeacon272657943881" width="0" height="0" alt="" src="./index_files/0" style="width: 0px; height: 0px; display: none; visibility: hidden;"><img id="batBeacon199526458739" width="0" height="0" alt="" src="./index_files/0(1)" style="width: 0px; height: 0px; display: none; visibility: hidden;"><img id="batBeacon82061381861" width="0" height="0" alt="" src="./index_files/0(2)" style="width: 0px; height: 0px; display: none; visibility: hidden;"><img id="batBeacon248283928785" width="0" height="0" alt="" src="./index_files/0(3)" style="width: 0px; height: 0px; display: none; visibility: hidden;"><img id="batBeacon993809104152" width="0" height="0" alt="" src="./index_files/0(4)" style="width: 0px; height: 0px; display: none; visibility: hidden;"><img id="batBeacon392141832578" width="0" height="0" alt="" src="./index_files/0(5)" style="width: 0px; height: 0px; display: none; visibility: hidden;"><img id="batBeacon236376979687" width="0" height="0" alt="" src="./index_files/0(6)" style="width: 0px; height: 0px; display: none; visibility: hidden;"><img id="batBeacon393463882185" width="0" height="0" alt="" src="./index_files/0(7)" style="width: 0px; height: 0px; display: none; visibility: hidden;"><img id="batBeacon577688884681" width="0" height="0" alt="" src="./index_files/0(8)" style="width: 0px; height: 0px; display: none; visibility: hidden;"><img id="batBeacon629422119341" width="0" height="0" alt="" src="./index_files/0(9)" style="width: 0px; height: 0px; display: none; visibility: hidden;"></div><iframe owner="archetype" title="archetype" style="display: none; visibility: hidden;" src="./index_files/saved_resource.html"></iframe><img src="./index_files/adsct" height="1" width="1" style="display: none;"><img src="./index_files/adsct(1)" height="1" width="1" style="display: none;"><img src="./index_files/adsct(2)" height="1" width="1" style="display: none;"><img src="./index_files/adsct(3)" height="1" width="1" style="display: none;"><img src="./index_files/adsct(4)" height="1" width="1" style="display: none;"><img src="./index_files/adsct(5)" height="1" width="1" style="display: none;">
+<div class="go2933276541 go2369186930" id="hs-web-interactives-top-anchor"><div id="hs-interactives-modal-overlay" class="go1632949049"></div></div>
+<div class="go2933276541 go1348078617" id="hs-web-interactives-bottom-anchor"></div>
+<div id="hs-web-interactives-floating-container">
+  <div id="hs-web-interactives-floating-top-left-anchor" class="go2417249464 go613305155">
+  </div>
+  <div id="hs-web-interactives-floating-top-right-anchor" class="go2417249464 go471583506">
+  </div>
+  <div id="hs-web-interactives-floating-bottom-left-anchor" class="go2417249464 go3921366393">
+  </div>
+  <div id="hs-web-interactives-floating-bottom-right-anchor" class="go2417249464 go3967842156">
+  </div>
+</div><iframe height="0" width="0" style="display: none; visibility: hidden;" src="./index_files/saved_resource(1).html"></iframe>
+<iframe sandbox="" style="display: none;" src="./index_files/saved_resource(2).html"></iframe></body><grammarly-desktop-integration data-grammarly-shadow-root="true"><template shadowrootmode="open"><style>
+      div.grammarly-desktop-integration {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+        -moz-user-select: none;
+        -webkit-user-select: none;
+        -ms-user-select:none;
+        user-select:none;
+      }
+
+      div.grammarly-desktop-integration:before {
+        content: attr(data-content);
+      }
+    </style><div aria-label="grammarly-integration" role="group" tabindex="-1" class="grammarly-desktop-integration" data-content="{&quot;mode&quot;:&quot;full&quot;,&quot;isActive&quot;:true,&quot;isUserDisabled&quot;:false}"></div></template></grammarly-desktop-integration><iframe id="ce_proto_iframe" title="CrazyEgg Tracking iframe" style="display: none;" src="./index_files/saved_resource(3).html"></iframe></html>
